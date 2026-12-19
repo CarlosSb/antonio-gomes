@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { profilePhoto } from "@/content/photo";
 import AnalyticsLink from "@/components/analytics/AnalyticsLink";
 import Section from "@/components/Section";
 import type { LocalizedProfileContent } from "@/content/profile";
@@ -19,7 +20,7 @@ export default function ResumeSection({ content, id = "resume" }: ResumeSectionP
         <div className="flex items-center gap-4">
           <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded-full border border-slate-700/60">
             <Image
-              src="/antonio.jpg"
+              src={profilePhoto}
               alt={content.profile.name}
               fill
               sizes="56px"

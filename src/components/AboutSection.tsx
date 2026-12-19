@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { profilePhoto } from "@/content/photo";
 import Section from "@/components/Section";
 import type { LocalizedProfileContent } from "@/content/profile";
 
@@ -15,7 +16,7 @@ export default function AboutSection({ content }: AboutSectionProps) {
         <div className="flex flex-col gap-5 sm:flex-row">
           <div className="relative h-28 w-28 shrink-0 overflow-hidden rounded-2xl border border-slate-700/60">
             <Image
-              src="/antonio.jpg"
+              src={profilePhoto}
               alt={content.profile.name}
               fill
               sizes="112px"
