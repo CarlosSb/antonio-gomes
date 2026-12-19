@@ -51,6 +51,7 @@ type HeroContent = {
   headlineLead: string;
   headlineAccent: string;
   description: string;
+  institutionalLine: string;
   aboutLinkLabel: string;
   tags: string[];
 };
@@ -115,6 +116,7 @@ type AboutPageContent = {
     deliveredBullets: string[];
     studyingTitle: string;
     studyingLine: string;
+    educationLine: string;
   };
   introTitle: string;
   introPoints: string[];
@@ -304,7 +306,7 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
       ...sharedProfile,
       role: "Engenheiro de Software Fullstack",
       summary:
-        "Engenheiro de Software Fullstack com experiência na construção de produtos SaaS, plataformas operacionais e infraestrutura de mensagens. Trabalho com React, Next.js, Node.js e Go, conectando produto, arquitetura e operação em produção.",
+        "Engenheiro de Software Fullstack com experiência na construção de produtos SaaS, plataformas operacionais e infraestrutura de mensagens. Trabalho com React, Next.js, Node.js e TypeScript, conectando produto, arquitetura e operação.",
     },
     navigation: {
       home: "Início",
@@ -352,6 +354,8 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
       headlineAccent: "Eu gosto de pôr ideias para funcionar.",
       description:
         "Construo sistemas, interfaces e automações para problemas que parecem maiores do que deveriam. Às vezes começo pelo código; quase sempre começo tentando entender por que aquilo ficou complicado.",
+      institutionalLine:
+        "Desenvolvedor Fullstack · React, Next.js, Node.js e TypeScript · São Benedito/CE · remoto · aberto a vagas",
       aboutLinkLabel: "Um pouco sobre mim →",
       tags: ["Produtos SaaS", "Infraestrutura e integrações", "Performance e resiliência"],
     },
@@ -437,7 +441,7 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
         "Construo produtos web que precisam funcionar de verdade, do front-end à operação em produção.",
       homeAbout: {
         layerOneLines: [
-          "Sou desenvolvedor fullstack com 4+ anos no ecossistema JavaScript, com experiência na evolução de plataformas de automação e chatbots.",
+          "Sou desenvolvedor fullstack desde 2021 no ecossistema JavaScript, com experiência na evolução de plataformas de automação e chatbots.",
           "Tenho vivência com modernização de legados, performance, testes automatizados, virtualização, caching e arquiteturas desacopladas.",
           "Na Ligo.cloud, continuei a evolução do Ligo Bots, contribuindo também em iniciativas de migração para AWS e arquitetura serverless.",
           "Na Code7, atuei na sustentação e evolução da Boteria, equilibrando legado, integrações e entrega contínua de novas funcionalidades.",
@@ -460,6 +464,8 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
         studyingTitle: "Agora estudando",
         studyingLine:
           "Python, fundamentos de segurança em aplicações web (OWASP e autenticação), IA aplicada a produtos web e inglês autodidata para comunicação técnica.",
+        educationLine:
+          "Formação: Técnico em Redes de Computadores (concluído) — EEEP Prof. Sebastião Vasconcelos Sobrinho, 2008–2011.",
       },
       introTitle: "Introdução",
       introPoints: [
@@ -470,6 +476,16 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
       ],
       timelineTitle: "Linha da Carreira",
       timelineItems: [
+        {
+          company: "Produtos próprios e projetos independentes",
+          period: "2025 – hoje",
+          role: "Desenvolvedor Fullstack",
+          highlights: [
+            "Construção e teste de produtos próprios (Pitomba Bio, Mercantils e ÓticaPlus), ainda sem usuários reais em produção.",
+            "Gordo Construções: cliente real em produção, com site institucional e painel administrativo.",
+            "ONG Tudo por Amor: site institucional com CMS headless feito para a ONG.",
+          ],
+        },
         {
           company: "Ligo.cloud",
           period: "Apr 2024 – Apr 2025",
@@ -486,7 +502,7 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
           period: "May 2021 – Apr 2024",
           role: "Analista de Desenvolvimento de Sistemas",
           highlights: [
-            "Atuação no desenvolvimento e sustentação da Code7 Boteria, plataforma low-code para criação e gestão de chatbots.",
+            "Atuação no desenvolvimento e sustentação da Code7 Boteria, plataforma para criação e gestão de chatbots.",
             "Participação na modernização de um sistema legado, com interfaces em React e backend Node.js para orquestração e processamento assíncrono.",
             "Experiência com MongoDB, Redis e integrações com APIs externas em cenários de maior volume e evolução contínua do produto.",
           ],
@@ -547,15 +563,15 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
     resumePage: {
       title: "Currículo",
       description:
-        "Baixe meu currículo em português ou inglês em PDF.",
+        "Baixe meu currículo em português em PDF.",
       downloadTitle: "Downloads",
       highlights: [
-        "4+ anos construindo aplicações fullstack em produção.",
+        "Desde 2021 construindo aplicações fullstack: Code7, Ligo.cloud e produtos próprios.",
         "Experiência prática com SaaS, integrações, billing, performance e arquitetura escalável.",
         "Foco em produto, qualidade técnica e execução ponta a ponta.",
       ],
       lastUpdateLabel: "Última atualização",
-      lastUpdateValue: "Fevereiro de 2026",
+      lastUpdateValue: "Dezembro de 2026",
     },
     contactPage: {
       title: "Contato",
@@ -576,12 +592,22 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
     },
     experience: [
       {
+        company: "Produtos próprios e projetos independentes",
+        period: "2025 – hoje",
+        role: "Desenvolvedor Fullstack",
+        bullets: [
+          "Construção e teste de produtos próprios (Pitomba Bio, Mercantils e ÓticaPlus), ainda sem usuários reais em produção.",
+          "Gordo Construções: cliente real em produção, com site institucional e painel administrativo.",
+          "ONG Tudo por Amor: site institucional com CMS headless feito para a ONG.",
+        ],
+      },
+      {
         company: "Ligo.cloud",
         period: "Apr 2024 – Apr 2025",
         role: "Analista de Desenvolvimento de Sistemas",
         bullets: [
           "Continuidade da atuação no produto iniciado na Code7 Boteria após a transição estrutural para a Ligo.cloud.",
-          "Atuação na evolução do Ligo Bots, plataforma low-code para jornadas conversacionais com foco em escalabilidade e maior volume.",
+          "Atuação na evolução do Ligo Bots, plataforma para jornadas conversacionais com foco em escalabilidade e maior volume.",
           "Participação em iniciativas de migração de GCP para AWS para suportar crescimento, carga e performance.",
           "Desenvolvimento de funcionalidades serverless com AWS Lambda, API Gateway, SQS, DynamoDB e S3.",
           "Apoio na evolução para arquiteturas mais desacopladas, com foco em manutenibilidade, testabilidade e testes automatizados.",
@@ -593,7 +619,7 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
         period: "May 2021 – Apr 2024",
         role: "Analista de Desenvolvimento de Sistemas",
         bullets: [
-          "Atuação no desenvolvimento e sustentação da Code7 Boteria, plataforma low-code para criação e gestão de chatbots.",
+          "Atuação no desenvolvimento e sustentação da Code7 Boteria, plataforma para criação e gestão de chatbots.",
           "Participação na modernização de um sistema legado, equilibrando sustentação e evolução contínua do produto.",
           "Desenvolvimento de interfaces em React (SPA), com foco em usabilidade e performance em fluxos complexos.",
           "Integração com backend Node.js em módulos de orquestração, processamento assíncrono e uso de filas.",
@@ -642,7 +668,7 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
       ...sharedProfile,
       role: "Full-Stack Software Engineer",
       summary:
-        "Full-stack software engineer experienced in building SaaS products, operational platforms, and messaging infrastructure. I work with React, Next.js, Node.js, and Go, connecting product, architecture, and production operations.",
+        "Full-stack software engineer experienced in building SaaS products, operational platforms, and messaging infrastructure. I work with React, Next.js, Node.js, and TypeScript, connecting product, architecture, and operations.",
     },
     navigation: {
       home: "Home",
@@ -690,6 +716,8 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
       headlineAccent: "I like turning ideas into working things.",
       description:
         "I build systems, interfaces, and automations for problems that seem bigger than they should be. Sometimes I start with code; most of the time, I start by asking why things got complicated.",
+      institutionalLine:
+        "Full-Stack Developer · React, Next.js, Node.js and TypeScript · São Benedito/CE, Brazil · remote · open to roles",
       aboutLinkLabel: "A little about me →",
       tags: ["SaaS products", "Infrastructure and integrations", "Performance and resilience"],
     },
@@ -775,7 +803,7 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
         "I build web products that need to work in the real world, from frontend to production operations.",
       homeAbout: {
         layerOneLines: [
-          "I am a full-stack developer with 4+ years in the JavaScript ecosystem, with hands-on experience evolving automation and chatbot platforms.",
+          "I am a full-stack developer since 2021 in the JavaScript ecosystem, with hands-on experience evolving automation and chatbot platforms.",
           "My background includes legacy modernization, performance work, automated testing, virtualization, caching, and decoupled architectures.",
           "At Ligo.cloud, I continued the evolution of Ligo Bots while contributing to AWS migration initiatives and serverless architecture.",
           "At Code7, I worked on the maintenance and evolution of Boteria, balancing legacy constraints, integrations, and continuous feature delivery.",
@@ -798,6 +826,8 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
         studyingTitle: "Currently studying",
         studyingLine:
           "Python, web application security fundamentals (OWASP and authentication), AI applied to web products, and self-taught English for technical communication.",
+        educationLine:
+          "Education: Technical degree in Computer Networks (completed) — EEEP Prof. Sebastião Vasconcelos Sobrinho, 2008–2011.",
       },
       introTitle: "Introduction",
       introPoints: [
@@ -808,6 +838,16 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
       ],
       timelineTitle: "Career Timeline",
       timelineItems: [
+        {
+          company: "Own products and independent projects",
+          period: "2025 – present",
+          role: "Full-Stack Developer",
+          highlights: [
+            "Building and testing my own products (Pitomba Bio, Mercantils, and ÓticaPlus), not yet with real users in production.",
+            "Gordo Construções: a real client in production, with an institutional website and admin panel.",
+            "ONG Tudo por Amor: institutional website with a headless CMS built for the NGO.",
+          ],
+        },
         {
           company: "Ligo.cloud",
           period: "Apr 2024 – Apr 2025",
@@ -824,7 +864,7 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
           period: "May 2021 – Apr 2024",
           role: "Systems Development Analyst",
           highlights: [
-            "Worked on the development and maintenance of Code7 Boteria, a low-code platform for creating and managing chatbots.",
+            "Worked on the development and maintenance of Code7 Boteria, a platform for creating and managing chatbots.",
             "Participated in the modernization of a legacy system, with React interfaces and Node.js backend modules for orchestration and async processing.",
             "Worked with MongoDB, Redis, and multiple external APIs in higher-volume product scenarios.",
           ],
@@ -884,15 +924,15 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
     },
     resumePage: {
       title: "Resume",
-      description: "Download my resume in Portuguese or English PDF formats.",
+      description: "Download my resume in Portuguese (PDF).",
       downloadTitle: "Downloads",
       highlights: [
-        "4+ years building fullstack production systems.",
+        "Building full-stack applications since 2021: Code7, Ligo.cloud, and my own products.",
         "Hands-on work with SaaS, integrations, billing, performance, and scalable architecture.",
         "Strong focus on product, technical quality, and end-to-end execution.",
       ],
       lastUpdateLabel: "Last update",
-      lastUpdateValue: "February 2026",
+      lastUpdateValue: "December 2026",
     },
     contactPage: {
       title: "Contact",
@@ -913,12 +953,22 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
     },
     experience: [
       {
+        company: "Own products and independent projects",
+        period: "2025 – present",
+        role: "Full-Stack Developer",
+        bullets: [
+          "Building and testing my own products (Pitomba Bio, Mercantils, and ÓticaPlus), not yet with real users in production.",
+          "Gordo Construções: a real client in production, with an institutional website and admin panel.",
+          "ONG Tudo por Amor: institutional website with a headless CMS built for the NGO.",
+        ],
+      },
+      {
         company: "Ligo.cloud",
         period: "Apr 2024 – Apr 2025",
         role: "Systems Development Analyst",
         bullets: [
           "Continued working on the product that started as Code7 Boteria after the structural transition to Ligo.cloud.",
-          "Worked on the evolution of Ligo Bots, a low-code platform for conversational journeys with focus on scalability and larger volumes.",
+          "Worked on the evolution of Ligo Bots, a platform for conversational journeys with focus on scalability and larger volumes.",
           "Contributed to GCP-to-AWS migration initiatives to support growth, load, and performance.",
           "Developed serverless features using AWS Lambda, API Gateway, SQS, DynamoDB, and S3.",
           "Supported the move toward more decoupled architectures, with focus on maintainability, testability, and automated testing.",
@@ -930,7 +980,7 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
         period: "May 2021 – Apr 2024",
         role: "Systems Development Analyst",
         bullets: [
-          "Worked on the development and maintenance of Code7 Boteria, a low-code platform for creating and managing chatbots.",
+          "Worked on the development and maintenance of Code7 Boteria, a platform for creating and managing chatbots.",
           "Participated in the modernization of a legacy system while balancing support work and continuous product evolution.",
           "Built React SPA interfaces with focus on usability and performance in complex flows.",
           "Integrated with Node.js backend modules for orchestration, asynchronous processing, and queue-based workflows.",

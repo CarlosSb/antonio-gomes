@@ -1,3 +1,4 @@
+import Image from "next/image";
 import AnalyticsLink from "@/components/analytics/AnalyticsLink";
 import Section from "@/components/Section";
 import type { LocalizedProfileContent } from "@/content/profile";
@@ -15,7 +16,21 @@ export default function ResumeSection({ content, id = "resume" }: ResumeSectionP
       description={content.resumePage.description}
     >
       <article className="rounded-xl border border-slate-800 bg-slate-900/40 p-5 sm:p-6">
-        <h3 className="text-lg font-semibold text-slate-100">{content.resumePage.downloadTitle}</h3>
+        <div className="flex items-center gap-4">
+          <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded-full border border-slate-700/60">
+            <Image
+              src="/antonio.jpg"
+              alt={content.profile.name}
+              fill
+              sizes="56px"
+              className="object-cover"
+            />
+          </div>
+          <div>
+            <p className="text-base font-semibold text-slate-100">{content.profile.name}</p>
+            <h3 className="text-sm font-medium text-slate-400">{content.resumePage.downloadTitle}</h3>
+          </div>
+        </div>
         <ul className="mt-4 space-y-2 text-sm leading-relaxed text-slate-300">
           {content.resumePage.highlights.map((highlight) => (
             <li key={highlight} className="flex gap-2">
@@ -36,15 +51,6 @@ export default function ResumeSection({ content, id = "resume" }: ResumeSectionP
             className="rounded-md bg-sky-500 px-4 py-2 text-sm font-semibold text-slate-950 transition-all duration-200 hover:opacity-90 hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500"
           >
             {content.actions.downloadPt}
-          </AnalyticsLink>
-          <AnalyticsLink
-            href="/resume-en.pdf"
-            download
-            eventName="resume_download_clicked"
-            eventProperties={{ file: "resume-en.pdf", locale: "en", location: id }}
-            className="rounded-md border border-slate-700 px-4 py-2 text-sm font-semibold text-slate-100 transition-all duration-200 hover:border-slate-600 hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500"
-          >
-            {content.actions.downloadEn}
           </AnalyticsLink>
           <AnalyticsLink
             href={content.profile.linkedinUrl}

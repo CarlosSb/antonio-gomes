@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Section from "@/components/Section";
 import type { LocalizedProfileContent } from "@/content/profile";
 
@@ -11,12 +12,24 @@ export default function AboutSection({ content }: AboutSectionProps) {
   return (
     <Section id="sobre" title={content.aboutPage.title} description={content.aboutPage.description}>
       <article className="space-y-5 rounded-xl border border-slate-800 bg-slate-900/40 p-5">
-        <div className="space-y-2">
-          {homeAbout.layerOneLines.map((line) => (
-            <p key={line} className="text-sm leading-relaxed text-slate-300">
-              {line}
-            </p>
-          ))}
+        <div className="flex flex-col gap-5 sm:flex-row">
+          <div className="relative h-28 w-28 shrink-0 overflow-hidden rounded-2xl border border-slate-700/60">
+            <Image
+              src="/antonio.jpg"
+              alt={content.profile.name}
+              fill
+              sizes="112px"
+              className="object-cover"
+            />
+          </div>
+          <div className="space-y-2">
+            {homeAbout.layerOneLines.map((line) => (
+              <p key={line} className="text-sm leading-relaxed text-slate-300">
+                {line}
+              </p>
+            ))}
+            <p className="pt-1 text-sm text-slate-400">{homeAbout.educationLine}</p>
+          </div>
         </div>
 
         <details className="rounded-lg border border-slate-800 bg-slate-950/40 p-4">

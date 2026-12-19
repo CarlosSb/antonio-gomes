@@ -50,6 +50,10 @@ export default function Hero({ content, locale, projects }: HeroProps) {
             {content.hero.description}
           </p>
 
+          <p className="text-sm font-medium tracking-wide text-lime-200/90">
+            {content.hero.institutionalLine}
+          </p>
+
           <Link
             href={withLocalePath(locale, "/about")}
             className="inline-flex w-fit text-sm font-medium text-slate-300 underline decoration-slate-600 underline-offset-8 transition-colors duration-200 hover:text-lime-200 hover:decoration-lime-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500"
@@ -64,6 +68,13 @@ export default function Hero({ content, locale, projects }: HeroProps) {
             >
               {content.actions.viewProjects}
             </Link>
+            <a
+              href="/resume-pt.pdf"
+              download
+              className="rounded-xl border border-slate-600 px-5 py-3 text-sm font-semibold text-slate-100 transition-colors duration-200 hover:border-lime-300/60 hover:text-lime-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500"
+            >
+              {content.actions.downloadResume}
+            </a>
           </div>
         </div>
 
@@ -76,7 +87,7 @@ export default function Hero({ content, locale, projects }: HeroProps) {
             return (
               <Link
                 href={withLocalePath(locale, `/projects/${project.slug}`)}
-                className="absolute left-0 top-14 block w-[82%] overflow-hidden rounded-2xl border border-slate-700/45 bg-slate-900 p-2 shadow-[0_20px_50px_-32px_rgba(15,23,42,0.35)] transition duration-300 hover:-translate-y-1 hover:border-lime-300/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-lime-300 sm:left-6 sm:w-[76%]"
+                className="absolute left-0 top-6 z-10 block w-[82%] overflow-hidden rounded-2xl border border-slate-700/45 bg-slate-900 p-2 shadow-[0_20px_50px_-32px_rgba(15,23,42,0.35)] transition duration-300 hover:-translate-y-1 hover:border-lime-300/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-lime-300 sm:left-6 sm:w-[76%]"
                 aria-label={`${content.actions.caseStudy}: ${project.title}`}
               >
                 <div className="relative aspect-[16/10] overflow-hidden rounded-xl bg-slate-800">
@@ -90,7 +101,7 @@ export default function Hero({ content, locale, projects }: HeroProps) {
                     />
                   ) : null}
                 </div>
-                <p className="truncate px-2 py-2 text-left text-sm font-medium text-slate-200">
+                <p className="px-2 py-2 text-left text-sm font-medium leading-snug text-slate-200">
                   {project.title}
                 </p>
               </Link>

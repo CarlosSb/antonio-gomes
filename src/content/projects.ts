@@ -147,8 +147,8 @@ export const projects: Project[] = [
       en: ["Next.js Hub as the operational source of truth", "Python/FastAPI Agent for conversations and tools", "Go Gateway for resilient transport", "PostgreSQL, Redis, and durable queues"],
     },
     technicalDecisions: {
-      pt: ["Separação de responsabilidades entre Hub, Agent e Gateway.", "Outbox persistida antes do envio para garantir retry e rastreabilidade.", "Carrinho compartilhado entre WhatsApp e Vitrine sem duplicar a operação."],
-      en: ["Clear separation of responsibilities between Hub, Agent, and Gateway.", "Persisted outbox before delivery to guarantee retries and traceability.", "Shared cart across WhatsApp and storefront without duplicating operations."],
+      pt: ["Separação de responsabilidades entre Hub, Agent e Gateway.", "Stack principal minha: React/Next.js/Node.js/TypeScript. Arquitetura do produto: Go no gateway de mensageria (Pitomba Gateway) e Python/FastAPI no agent (Mercantils Agent) — serviços do Mercantils, não experiência profissional anterior nessas linguagens. Projeto construído com assistência de IA.", "Outbox persistida antes do envio para garantir retry e rastreabilidade.", "Carrinho compartilhado entre WhatsApp e Vitrine sem duplicar a operação."],
+      en: ["Clear separation of responsibilities between Hub, Agent, and Gateway.", "My main stack: React/Next.js/Node.js/TypeScript. Product architecture: Go in the messaging gateway (Pitomba Gateway) and Python/FastAPI in the agent (Mercantils Agent) — Mercantils services, not prior professional experience in those languages. Built with AI assistance.", "Persisted outbox before delivery to guarantee retries and traceability.", "Shared cart across WhatsApp and storefront without duplicating operations."],
     },
     impact: {
       pt: ["Conecta atendimento conversacional e operação de loja em um fluxo único.", "Permite que a equipe assuma a conversa sem perder o pedido logístico."],
