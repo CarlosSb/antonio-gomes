@@ -488,7 +488,7 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
         },
         {
           company: "Ligo.cloud",
-          period: "Apr 2024 – Apr 2025",
+          period: "abr. 2024 – abr. 2025",
           role: "Analista de Desenvolvimento de Sistemas",
           highlights: [
             "Continuidade da atuação no Ligo Bots após a transição da Code7, com foco em escalabilidade e atendimento a maiores volumes.",
@@ -499,7 +499,7 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
         },
         {
           company: "Code7",
-          period: "May 2021 – Apr 2024",
+          period: "mai. 2021 – abr. 2024",
           role: "Analista de Desenvolvimento de Sistemas",
           highlights: [
             "Atuação no desenvolvimento e sustentação da Code7 Boteria, plataforma para criação e gestão de chatbots.",
@@ -603,7 +603,7 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
       },
       {
         company: "Ligo.cloud",
-        period: "Apr 2024 – Apr 2025",
+        period: "abr. 2024 – abr. 2025",
         role: "Analista de Desenvolvimento de Sistemas",
         bullets: [
           "Continuidade da atuação no produto iniciado na Code7 Boteria após a transição estrutural para a Ligo.cloud.",
@@ -616,7 +616,7 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
       },
       {
         company: "Code7",
-        period: "May 2021 – Apr 2024",
+        period: "mai. 2021 – abr. 2024",
         role: "Analista de Desenvolvimento de Sistemas",
         bullets: [
           "Atuação no desenvolvimento e sustentação da Code7 Boteria, plataforma para criação e gestão de chatbots.",

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ProjectDetailsPageView from "@/components/pages/ProjectDetailsPageView";
 import ProjectNotFoundView from "@/components/pages/ProjectNotFoundView";
 import { locales, type Locale } from "@/content/profile";
-import { getAllProjects, getContent, getProjectBySlug, getProjectSummary } from "@/lib/content";
+import { getAllProjects, getContent, getProjectBySlug, getProjectSummary, getProjectTitle } from "@/lib/content";
 import { isLocale } from "@/lib/i18n";
 import { createMetadata } from "@/lib/seo";
 
@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: ProjectDetailPageProps): Prom
   }
 
   return createMetadata({
-    title: project.seoTitle ?? `${project.title} | ${content.seo.siteName}`,
+    title: project.seoTitle ?? `${getProjectTitle(project, resolvedLocale)} | ${content.seo.siteName}`,
     description: getProjectSummary(project, resolvedLocale),
     pathname: `/${resolvedLocale}/projects/${project.slug}`,
     locale: resolvedLocale,

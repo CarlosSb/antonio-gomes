@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: AboutPageProps): Promise<Meta
   return createMetadata({
     title: `${content.aboutPage.title} | ${content.seo.siteName}`,
     description: content.aboutPage.description,
-    pathname: `/${resolvedLocale}`,
+    pathname: `/${resolvedLocale}/about`,
     locale: resolvedLocale,
   });
 }

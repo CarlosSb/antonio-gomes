@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { LocalizedProfileContent, Locale } from "@/content/profile";
 import type { Project } from "@/content/projects";
-import { localizeText } from "@/lib/content";
+import { getProjectTitle, localizeText } from "@/lib/content";
 import { withLocalePath } from "@/lib/i18n";
 
 type HeroProps = {
@@ -88,13 +88,13 @@ export default function Hero({ content, locale, projects }: HeroProps) {
               <Link
                 href={withLocalePath(locale, `/projects/${project.slug}`)}
                 className="absolute left-0 top-6 z-10 block w-[82%] overflow-hidden rounded-2xl border border-slate-700/45 bg-slate-900 p-2 shadow-[0_20px_50px_-32px_rgba(15,23,42,0.35)] transition duration-300 hover:-translate-y-1 hover:border-lime-300/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-lime-300 sm:left-6 sm:w-[76%]"
-                aria-label={`${content.actions.caseStudy}: ${project.title}`}
+                aria-label={`${content.actions.caseStudy}: ${getProjectTitle(project, locale)}`}
               >
                 <div className="relative aspect-[16/10] overflow-hidden rounded-xl bg-slate-800">
                   {imageSource ? (
                     <Image
                       src={imageSource}
-                      alt={media ? localizeText(media.alt, locale) : project.title}
+                      alt={media ? localizeText(media.alt, locale) : getProjectTitle(project, locale)}
                       fill
                       sizes="(max-width: 640px) 80vw, 440px"
                       className="object-cover transition duration-500 hover:scale-105"
@@ -102,7 +102,7 @@ export default function Hero({ content, locale, projects }: HeroProps) {
                   ) : null}
                 </div>
                 <p className="px-2 py-2 text-left text-sm font-medium leading-snug text-slate-200">
-                  {project.title}
+                  {getProjectTitle(project, locale)}
                 </p>
               </Link>
             );
@@ -117,13 +117,13 @@ export default function Hero({ content, locale, projects }: HeroProps) {
                   key={project.slug}
                   href={withLocalePath(locale, `/projects/${project.slug}`)}
                   className="group block min-w-0 flex-1 rounded-xl border border-slate-700/45 bg-slate-900 p-1.5 transition duration-300 hover:-translate-y-1 hover:border-lime-300/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lime-300"
-                  aria-label={`${content.actions.caseStudy}: ${project.title}`}
+                  aria-label={`${content.actions.caseStudy}: ${getProjectTitle(project, locale)}`}
                 >
                   <div className="relative aspect-square overflow-hidden rounded-lg bg-slate-800">
                     {imageSource ? (
                       <Image
                         src={imageSource}
-                        alt={media ? localizeText(media.alt, locale) : project.title}
+                        alt={media ? localizeText(media.alt, locale) : getProjectTitle(project, locale)}
                         fill
                         sizes="(max-width: 640px) 25vw, 150px"
                         className="object-cover transition duration-500 group-hover:scale-105"

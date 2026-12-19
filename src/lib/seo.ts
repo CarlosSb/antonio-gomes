@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { defaultLocale, profileContent, type Locale } from "@/content/profile";
 
-export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://example.com";
+export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://antonio-gomes.vercel.app";
 
 function joinUrl(pathname: string): string {
   if (!pathname || pathname === "/") {
@@ -25,6 +25,7 @@ function getLocalizedAlternates(pathname: string) {
   return {
     "pt-BR": joinUrl(`/pt${suffix ? `/${suffix}` : ""}`),
     "en-US": joinUrl(`/en${suffix ? `/${suffix}` : ""}`),
+    "x-default": joinUrl(`/pt${suffix ? `/${suffix}` : ""}`),
   };
 }
 
@@ -59,11 +60,13 @@ export function createMetadata({
       title,
       description,
       siteName: content.seo.siteName,
+      images: [{ url: joinUrl("/hero/og-hero.webp"), alt: title }],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
+      images: [joinUrl("/hero/og-hero.webp")],
     },
   };
 }

@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { LocalizedProfileContent, Locale } from "@/content/profile";
 import type { Project } from "@/content/projects";
-import { getProjectSummary, localizeText } from "@/lib/content";
+import { getProjectSummary, getProjectTitle, localizeText } from "@/lib/content";
 import { withLocalePath } from "@/lib/i18n";
 
 type ProjectCardProps = {
@@ -67,9 +67,9 @@ export default function ProjectCard({ project, content, locale, showDetails = tr
                 href={caseLink}
                 className="rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-lime-300"
               >
-                {project.title}
+                {getProjectTitle(project, locale)}
               </Link>
-            ) : project.title}
+            ) : getProjectTitle(project, locale)}
           </h3>
           <p className="line-clamp-3 text-sm leading-relaxed text-slate-300">{summary}</p>
         </div>
@@ -89,7 +89,7 @@ export default function ProjectCard({ project, content, locale, showDetails = tr
         {showDetails ? (
           <Link
             href={caseLink}
-            aria-label={`${content.actions.caseStudy}: ${project.title}`}
+            aria-label={`${content.actions.caseStudy}: ${getProjectTitle(project, locale)}`}
             className="text-sm font-medium text-slate-300 underline decoration-slate-600 underline-offset-4 transition-colors hover:text-lime-200 hover:decoration-lime-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-lime-300"
           >
             {content.actions.readStory} <span aria-hidden="true">→</span>

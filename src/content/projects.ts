@@ -23,7 +23,7 @@ export type ProjectMetric = {
 
 export type Project = {
   slug: string;
-  title: string;
+  title: LocalizedText;
   mainCase?: boolean;
   cardImage?: ProjectScreenshot;
   shortDescription?: LocalizedText;
@@ -48,7 +48,10 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "pitomba-bio",
-    title: "Pitomba Bio – Micro-SaaS de presença digital",
+    title: {
+      pt: "Pitomba Bio – Micro-SaaS de presença digital",
+      en: "Pitomba Bio – Digital presence micro-SaaS",
+    },
     mainCase: true,
     cardImage: {
       src: "/cases/pitomba-bio/home.png",
@@ -113,7 +116,10 @@ export const projects: Project[] = [
   },
   {
     slug: "mercantils",
-    title: "Mercantils – Operação de vendas para mercados locais",
+    title: {
+      pt: "Mercantils – Operação de vendas para mercados locais",
+      en: "Mercantils – Sales operations for local markets",
+    },
     cardImage: {
       src: "/cases/mercantils/home.png",
       alt: {
@@ -177,7 +183,10 @@ export const projects: Project[] = [
   },
   {
     slug: "pitomba-gateway",
-    title: "Pitomba Gateway – Gateway resiliente de mensagens",
+    title: {
+      pt: "Pitomba Gateway – Gateway resiliente de mensagens",
+      en: "Pitomba Gateway – Resilient messaging gateway",
+    },
     shortDescription: {
       pt: "Gateway Go para ingestão e despacho assíncrono de mensagens com filas duráveis, idempotência e integração com Evolution API.",
       en: "Go gateway for asynchronous message ingestion and dispatch with durable queues, idempotency, and Evolution API integration.",
@@ -220,7 +229,10 @@ export const projects: Project[] = [
   },
   {
     slug: "pitomba-tech-landing",
-    title: "Pitomba Tech – Landing institucional",
+    title: {
+      pt: "Pitomba Tech – Landing institucional",
+      en: "Pitomba Tech – Institutional landing page",
+    },
     shortDescription: {
       pt: "Landing institucional com narrativa de produtos, origem regional e arquitetura visual inspirada na Serra da Ibiapaba.",
       en: "Institutional landing page combining product narrative, regional identity, and a visual system inspired by the Ibiapaba mountains.",
@@ -260,7 +272,10 @@ export const projects: Project[] = [
   },
   {
     slug: "ong-tudo-por-amor",
-    title: "ONG Tudo por Amor",
+    title: {
+      pt: "ONG Tudo por Amor",
+      en: "ONG Tudo por Amor",
+    },
     mainCase: true,
     cardImage: {
       src: "/cases/ong/video-ong-tudo-por-amor.mp4",
@@ -451,7 +466,10 @@ The result was a simpler, faster, and more sustainable editorial workflow.`,
   },
   {
     slug: "digital-net-telecom",
-    title: "Digital.Net Telecom – Landing comercial para provedor",
+    title: {
+      pt: "Digital.Net Telecom – Landing comercial para provedor",
+      en: "Digital.Net Telecom – Commercial landing page for an ISP",
+    },
     featured: true,
     cardImage: {
       src: "/cases/digital-net-telecom/home-v2.png",
@@ -587,7 +605,10 @@ Content can come from Notion with caching and a local fallback, while interactiv
   },
   {
     slug: "provedor-connect",
-    title: "Provedor Connect – Plataforma ISP com Integração SGP",
+    title: {
+      pt: "Provedor Connect – Plataforma ISP com Integração SGP",
+      en: "Provedor Connect – ISP platform with SGP integration",
+    },
     featured: true,
     cardImage: {
       src: "/cases/provedor-connect/home.png",
@@ -771,7 +792,10 @@ That allowed the product to support multiple SGP providers without rewriting the
   },
   {
     slug: "otica-plus",
-    title: "ÓticaPlus – SaaS Multi-Tenant para Óticas",
+    title: {
+      pt: "ÓticaPlus – SaaS Multi-Tenant para Óticas",
+      en: "ÓticaPlus – Multi-tenant SaaS for optical shops",
+    },
     cardImage: {
       src: "/cases/otica-plus/dashboard.png",
       alt: {
@@ -939,7 +963,10 @@ I also refined API contracts, validation, caching, observability, upload hardeni
   },
   {
     slug: "gordo-construcoes",
-    title: "Gordo Construções – Plataforma Imobiliária Fullstack",
+    title: {
+      pt: "Gordo Construções – Plataforma Imobiliária Fullstack",
+      en: "Gordo Construções – Full-stack real estate platform",
+    },
     featured: true,
     cardImage: {
       src: "/cases/gordo-construcoes/home.png",
@@ -1121,7 +1148,10 @@ I also added cloud media storage and ISR workflows to balance SEO, speed, and fr
   },
   {
     slug: "tia-emilia",
-    title: "Tia Emília – E-commerce de Produtos Digitais com IA e PIX",
+    title: {
+      pt: "Tia Emília – E-commerce de Produtos Digitais com IA e PIX",
+      en: "Tia Emília – Digital products e-commerce with AI and PIX",
+    },
     cardImage: {
       src: "/cases/tia-emilia/home.png",
       alt: {

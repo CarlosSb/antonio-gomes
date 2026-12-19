@@ -75,6 +75,10 @@ export function localizeList(
   return value[locale] ?? value[defaultLocale] ?? [];
 }
 
+export function getProjectTitle(project: Project, locale: Locale): string {
+  return localizeText(project.title, locale);
+}
+
 export function getProjectSummary(project: Project, locale: Locale): string {
   return localizeText(
     project.shortDescription ?? project.summary ?? project.description,

@@ -4,7 +4,7 @@ import ProjectGallery from "@/components/ProjectGallery";
 import Section from "@/components/Section";
 import type { LocalizedProfileContent, Locale } from "@/content/profile";
 import type { ProjectLink, Project } from "@/content/projects";
-import { getProjectSummary, getPublicProjectLinks, localizeList, localizeText } from "@/lib/content";
+import { getProjectSummary, getProjectTitle, getPublicProjectLinks, localizeList, localizeText } from "@/lib/content";
 import { withLocalePath } from "@/lib/i18n";
 
 type ProjectDetailsPageViewProps = {
@@ -61,7 +61,7 @@ export default function ProjectDetailsPageView({
     <main className="mx-auto w-full max-w-4xl space-y-8 px-4 py-10 sm:px-6 sm:py-12">
       <Section
         id="project-header"
-        title={project.title}
+        title={getProjectTitle(project, locale)}
         description={getProjectSummary(project, locale)}
       >
         <div className="flex flex-wrap gap-3">
@@ -75,7 +75,7 @@ export default function ProjectDetailsPageView({
                 destination: "primary_project_link",
                 location: "project_details_header",
                 project_slug: project.slug,
-                project_title: project.title,
+                project_title: getProjectTitle(project, locale),
               }}
               className="rounded-md bg-sky-500 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-sky-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500"
             >
@@ -233,7 +233,7 @@ export default function ProjectDetailsPageView({
                   destination: projectLink.label,
                   location: "project_details_links",
                   project_slug: project.slug,
-                  project_title: project.title,
+                  project_title: getProjectTitle(project, locale),
                 }}
                 className="rounded-md border border-slate-700 px-4 py-2 text-sm font-semibold text-slate-100 transition hover:border-slate-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500"
               >

@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import { defaultLocale, profileContent } from "@/content/profile";
+import { siteUrl } from "@/lib/seo";
 import AnalyticsProvider from "@/components/analytics/AnalyticsProvider";
 
 const inter = Inter({
@@ -13,8 +14,18 @@ const inter = Inter({
 const baseContent = profileContent[defaultLocale];
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: baseContent.seo.defaultTitle,
   description: baseContent.seo.defaultDescription,
+  openGraph: {
+    type: "website",
+    locale: "pt_BR",
+    url: siteUrl,
+    title: baseContent.seo.defaultTitle,
+    description: baseContent.seo.defaultDescription,
+    siteName: baseContent.seo.siteName,
+    images: [{ url: "/hero/og-hero.webp", alt: baseContent.seo.defaultTitle }],
+  },
   manifest: "/favicon/manifest.json",
   icons: {
     icon: [
