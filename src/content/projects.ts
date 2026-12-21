@@ -470,7 +470,7 @@ The result was a simpler, faster, and more sustainable editorial workflow.`,
       pt: "Digital.Net Telecom – Landing comercial para provedor",
       en: "Digital.Net Telecom – Commercial landing page for an ISP",
     },
-    featured: true,
+    featured: false,
     cardImage: {
       src: "/cases/digital-net-telecom/home-v2.png",
       alt: {
@@ -793,8 +793,8 @@ That allowed the product to support multiple SGP providers without rewriting the
   {
     slug: "otica-plus",
     title: {
-      pt: "ÓticaPlus – SaaS Multi-Tenant para Óticas",
-      en: "ÓticaPlus – Multi-tenant SaaS for optical shops",
+      pt: "ÓticaPlus – A ficha da ótica, sem papel",
+      en: "ÓticaPlus – The optical shop record, without paper",
     },
     cardImage: {
       src: "/cases/otica-plus/dashboard.png",
@@ -804,28 +804,26 @@ That allowed the product to support multiple SGP providers without rewriting the
       },
     },
     shortDescription: {
-      pt: "SaaS multi-tenant para óticas com vitrine pública, propostas, pedidos/OS, financeiro, WhatsApp Agent e QR/OCR em um fluxo unificado.",
-      en: "Multi-tenant SaaS for optical stores with public storefronts, quotes, orders, finance, WhatsApp Agent, and QR/OCR in one unified flow.",
+      pt: "Nova versão fechada: ficha digital que substitui a ficha de papel da ótica — nasce na compra, acompanha produção, entrega, carnê e garantia, com um único saldo verdadeiro em todas as telas.",
+      en: "New closed version: a digital record that replaces the optical shop's paper card — born at purchase, it follows production, delivery, installments, and warranty, with one true balance on every screen.",
     },
     description: {
-      pt: `Sistema SaaS multi-tenant para a operação completa de óticas, conectando vitrine pública, leads, atendimento, propostas compartilháveis, pedidos/OS, financeiro, laboratórios e relatórios no mesmo produto.
-O projeto foi evoluído para reduzir retrabalho, melhorar rastreabilidade comercial, organizar cobrança recorrente e dar mais controle ao fluxo operacional.`,
-      en: `Multi-tenant SaaS for the full operation of optical stores, connecting public storefronts, leads, sales, shareable quotes, orders, finance, lab workflows, and reports in one product.
-The project evolved to reduce rework, improve sales traceability, structure recurring billing, and bring more control to daily operations.`,
+      pt: `Produto próprio, ainda sem usuários reais em produção. A nova versão foi fechada em torno de uma ideia simples: a ficha de papel que toda ótica conhece, digitalizada sem virar um ERP genérico. A ficha nasce na compra do óculos e só termina quando o cliente quita ou a garantia acaba.
+No caminho, ela carrega receita, armação e lente, etapa de produção, entrega, pagamentos e carnê — e o saldo é calculado uma única vez no backend, então nenhuma tela discorda da outra sobre quanto o cliente ainda deve.`,
+      en: `Own product, not yet with real users in production. The new version was closed around a simple idea: the paper record every optical shop knows, digitized without becoming a generic ERP. The record is born when the glasses are bought and only ends when the customer pays it off or the warranty expires.
+Along the way it carries the prescription, frame and lenses, production stage, delivery, payments, and installments — and the balance is computed once in the backend, so no screen disagrees with another about how much the customer still owes.`,
     },
     challenge: {
-      pt: `Atendimento, financeiro, laboratório, prospecção e presença digital operavam de forma fragmentada.
-Isso gerava retrabalho em cadastro, baixa rastreabilidade entre orçamento e pedido, pouca previsibilidade financeira e dificuldade para transformar leads em vendas acompanháveis.`,
-      en: `Sales, finance, lab operations, prospection, and digital presence were fragmented.
-That created repeated data entry, weak traceability between quote and order, low financial predictability, and friction turning leads into trackable sales.`,
+      pt: `Na ficha de papel, o saldo vive de anotação em anotação: entrada, parcelas, desconto e entrega com valor em aberto dependem da memória de quem atende. Na versão anterior do sistema, telas diferentes chegaram a mostrar saldos diferentes para a mesma venda — o tipo de erro que destrói a confiança do dono da ótica no número.
+O desafio da nova versão foi subtrair: menos módulos genéricos, um fluxo que o atendente entende em segundos e uma única verdade para o dinheiro.`,
+      en: `On the paper card, the balance lives from note to note: down payment, installments, discounts, and delivery with an open balance depend on the attendant's memory. In the system's previous version, different screens showed different balances for the same sale — the kind of error that destroys the shop owner's trust in the number.
+The new version's challenge was subtraction: fewer generic modules, a flow the attendant understands in seconds, and a single truth for the money.`,
     },
     solution: {
-      pt: `Desenvolvi uma arquitetura SaaS multi-tenant em Next.js App Router, TypeScript, Drizzle ORM e Supabase, com módulos integrados para CRM, propostas, pedidos, financeiro, laboratórios, vitrine pública e prospecção.
-Implementei governança por tenant, billing por plano, WhatsApp Agent, QR/OCR rastreável, propostas públicas com ciclo de aprovação e conversão segura para pedido/OS.
-Também refinei contratos de API, validação, cache, observabilidade, hardening de uploads e componentes recolhíveis para reduzir poluição visual em fluxos densos.`,
-      en: `I built a multi-tenant SaaS architecture with Next.js App Router, TypeScript, Drizzle ORM, and Supabase, integrating CRM, quotes, orders, finance, labs, public storefronts, and prospection.
-I implemented tenant governance, plan-based billing, WhatsApp Agent, traceable QR/OCR, public quotes with approval cycles, and safe conversion into orders.
-I also refined API contracts, validation, caching, observability, upload hardening, and collapsible components to reduce visual noise in dense workflows.`,
+      pt: `Reestruturei o domínio em torno da ficha: o backend é a única fonte de verdade para total, pagamentos e saldo; o front apenas espelha esse número, sem recalcular nada por conta própria. Cada pagamento é um registro próprio (entrada é o primeiro pagamento; pagamento misto vira mais de um registro; estorno é um registro negativo, nunca uma exclusão) e "quitado" só existe quando o saldo é zero.
+A entrega com saldo em aberto exige confirmação explícita mostrando o valor, a receita preserva o sinal do grau, e OCR/voz entram como atalhos de captura da receita — chamariz de entrada, não o centro do produto.`,
+      en: `I restructured the domain around the record: the backend is the single source of truth for total, payments, and balance; the frontend only mirrors that number and never recomputes anything on its own. Each payment is its own record (the down payment is the first payment; a mixed payment becomes multiple records; a reversal is a negative record, never a deletion), and "paid off" only exists when the balance is zero.
+Delivery with an open balance requires explicit confirmation showing the amount, the prescription preserves the sign of the lens power, and OCR/voice work as capture shortcuts for the prescription — an entry hook, not the product's center.`,
     },
     stack: [
       "Next.js 16",
@@ -840,64 +838,58 @@ I also refined API contracts, validation, caching, observability, upload hardeni
     ],
     architecture: {
       pt: [
-        "Monólito modular",
-        "Governança multi-tenant por loja e laboratório",
-        "Autenticação e autorização por contexto",
-        "Domínio de propostas separado do pedido operacional",
-        "Integração de QR/OCR, WhatsApp Agent e vitrine pública",
-        "Observabilidade e hardening incremental de APIs",
+        "Monólito modular em Next.js App Router",
+        "Backend como única fonte de verdade para total, pagamentos e saldo",
+        "Front como espelho: nenhuma tela calcula saldo por conta própria",
+        "Pagamentos como registros imutáveis; estorno é registro negativo",
+        "OCR/voz como camada de captura, separada do núcleo financeiro",
       ],
       en: [
-        "Modular monolith",
-        "Multi-tenant governance for stores and labs",
-        "Context-aware authentication and authorization",
-        "Quote domain separated from operational orders",
-        "QR/OCR, WhatsApp Agent, and public storefront integration",
-        "Incremental API observability and hardening",
+        "Modular monolith on Next.js App Router",
+        "Backend as the single source of truth for total, payments, and balance",
+        "Frontend as a mirror: no screen computes the balance on its own",
+        "Payments as immutable records; a reversal is a negative record",
+        "OCR/voice as a capture layer, separate from the financial core",
       ],
     },
     technicalDecisions: {
       pt: [
-        "Separei proposta comercial de pedido operacional para evitar financeiro duplicado durante negociação.",
-        "Usei Drizzle ORM e repositories/services incrementais para reduzir acoplamento entre App Router, banco e regras de negócio.",
-        "Mantive WhatsApp como adaptador de canal, preservando fallback manual quando o Agent ou provedor automático não está disponível.",
-        "Apliquei hardening multi-tenant, validação de IDs, rate limit em uploads e observabilidade nas rotas críticas sem reescrever o sistema.",
+        "Subtração antes de adição: a nova versão cortou o que não servia à ficha, em vez de empilhar módulos de ERP genérico.",
+        "Saldo derivado de registros de pagamento, nunca um campo editável que telas diferentes possam dessincronizar.",
+        "OCR/voz preservados como chamariz de captura, em trilha separada do núcleo — atalho de entrada, não dependência do fluxo.",
       ],
       en: [
-        "I separated commercial quotes from operational orders to avoid duplicated finance during negotiation.",
-        "I used Drizzle ORM and incremental repositories/services to reduce coupling between App Router, database access, and business rules.",
-        "I kept WhatsApp as a channel adapter, preserving manual fallback when the Agent or automatic provider is unavailable.",
-        "I applied multi-tenant hardening, ID validation, upload rate limits, and observability on critical routes without rewriting the system.",
+        "Subtraction before addition: the new version cut what did not serve the record instead of stacking generic ERP modules.",
+        "Balance derived from payment records, never an editable field that different screens can desync.",
+        "OCR/voice kept as a capture hook on a separate track from the core — an entry shortcut, not a flow dependency.",
       ],
     },
     highlights: {
       pt: [
-        "810 arquivos TypeScript",
-        "197 route handlers de API",
-        "53 tabelas/modelos Drizzle",
-        "Vitrine pública com leads e eventos",
-        "Proposta -> Pedido/OS -> Financeiro integrado",
+        "Ficha digital do nascimento à quitação ou fim da garantia",
+        "Saldo único calculado no backend — nenhuma tela recalcula",
+        "Carnê e pagamentos como registros próprios, com estorno rastreável",
+        "Entrega com saldo em aberto só com confirmação explícita do valor",
+        "OCR e voz como atalhos de captura da receita",
       ],
       en: [
-        "810 TypeScript files",
-        "197 API route handlers",
-        "53 Drizzle tables/models",
-        "Public storefront with leads and events",
-        "Integrated quote -> order -> finance workflow",
+        "Digital record from purchase to payoff or warranty end",
+        "Single balance computed in the backend — no screen recomputes it",
+        "Installments and payments as their own records, with traceable reversals",
+        "Delivery with an open balance only with explicit amount confirmation",
+        "OCR and voice as prescription capture shortcuts",
       ],
     },
     impact: {
       pt: [
-        "Fluxo comercial, operacional e financeiro centralizado",
-        "Rastreabilidade entre lead, proposta, OS, pagamento e laboratório",
-        "Redução de entrada manual com QR/OCR e mensagens prontas",
-        "Billing, planos, cupons e limites de filiais estruturados",
+        "O número em que o dono da ótica confia é o mesmo em qualquer tela",
+        "A ficha acompanha o cliente até quitar ou a garantia acabar, sem papel perdido",
+        "Atendente faz só o trabalho humano; o sistema carrega o resto do fluxo",
       ],
       en: [
-        "Centralized sales, operations, and finance workflow",
-        "Traceability across lead, quote, order, payment, and lab",
-        "Reduced manual entry with QR/OCR and prepared messages",
-        "Structured billing, plans, coupons, and branch limits",
+        "The number the shop owner trusts is the same on every screen",
+        "The record follows the customer until payoff or warranty end, with no lost paper",
+        "The attendant does only the human work; the system carries the rest of the flow",
       ],
     },
     gallery: [
@@ -913,52 +905,25 @@ I also refined API contracts, validation, caching, observability, upload hardeni
         },
       },
     ],
-    metrics: [
-      {
-        label: { pt: "Lighthouse", en: "Lighthouse" },
-        value: {
-          pt: "Mobile: [preencher] | Desktop: [preencher]",
-          en: "Mobile: [fill] | Desktop: [fill]",
-        },
-      },
-      {
-        label: { pt: "Tempo de publicação", en: "Publishing time" },
-        value: {
-          pt: "Antes: [preencher] -> Depois: [preencher]",
-          en: "Before: [fill] -> After: [fill]",
-        },
-      },
-      {
-        label: { pt: "SEO / Google Search Console", en: "SEO / Google Search Console" },
-        value: {
-          pt: "Impressões: [preencher] | Cliques: [preencher] | CTR: [preencher]",
-          en: "Impressions: [fill] | Clicks: [fill] | CTR: [fill]",
-        },
-      },
-    ],
     results: {
       pt: [
-        "Antes: comercial, financeiro e laboratório trabalhavam em paralelo -> Depois: a operação passou a seguir proposta -> pedido/OS -> financeiro -> laboratório.",
-        "Antes: leads e presença digital ficavam fora do sistema -> Depois: a vitrine pública passou a registrar leads, eventos e contato por WhatsApp.",
-        "Antes: cadastro manual gerava muito retrabalho -> Depois: QR/OCR e contexto de captura reduziram entrada manual em documentos críticos.",
-        "Antes: a cobrança era menos previsível -> Depois: billing por plano, carnês, recebíveis e despesas de laboratório deram mais controle operacional.",
-        "Antes: permissões e IDs eram pontos sensíveis -> Depois: validações por tenant e hardening de APIs reforçaram a governança de acesso.",
+        "Antes: a mesma venda mostrava saldos diferentes em telas diferentes -> Depois: um único saldo, calculado no backend e espelhado no front.",
+        "Antes: a ficha de papel dependia de anotação e memória -> Depois: a ficha digital nasce na compra e só fecha na quitação ou no fim da garantia.",
+        "Antes: entregar com valor em aberto era ambíguo -> Depois: a entrega exige confirmação explícita do saldo restante.",
       ],
       en: [
-        "Before: sales, finance, and lab worked in parallel -> After: operations moved through quote -> order -> finance -> lab.",
-        "Before: leads and digital presence lived outside the system -> After: the public storefront started tracking leads, events, and WhatsApp contact.",
-        "Before: manual registration caused significant rework -> After: QR/OCR and capture context reduced manual input on critical documents.",
-        "Before: billing was less predictable -> After: plan billing, installments, receivables, and lab expenses brought more operational control.",
-        "Before: permissions and IDs were sensitive points -> After: tenant validation and API hardening strengthened access governance.",
+        "Before: the same sale showed different balances on different screens -> After: one balance, computed in the backend and mirrored in the frontend.",
+        "Before: the paper card depended on notes and memory -> After: the digital record is born at purchase and only closes at payoff or warranty end.",
+        "Before: delivering with an open amount was ambiguous -> After: delivery requires explicit confirmation of the remaining balance.",
       ],
     },
     links: [
       {
         label: "Live",
-        href: "https://otica-plus-app.vercel.app/api/auth/auto-login?token=cmp8refq0t23mklmm",
+        href: "https://otica-plus-app.vercel.app",
       },
     ],
-    featured: false,
+    featured: true,
     seoTitle: "ÓticaPlus | Antonio Gomes",
   },
   {

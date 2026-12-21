@@ -457,7 +457,7 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
         deliveredTitle: "O que eu já entreguei",
         deliveredBullets: [
           "ONG Tudo por Amor: site institucional com CMS headless, SEO técnico e autonomia editorial para a equipe.",
-          "ÓticaPlus: SaaS multi-tenant para óticas com propostas compartilháveis, pedidos/OS, financeiro, vitrine pública, WhatsApp Agent, QR/OCR e governança por tenant.",
+          "ÓticaPlus: ficha digital que substitui a ficha de papel da ótica — compra, produção, entrega, carnê e garantia com um único saldo verdadeiro em todas as telas. Nova versão fechada, ainda sem usuários reais.",
           "Provedor Connect e Digital.Net: produtos para ISP com autoatendimento, painel admin, APIs e padronização operacional.",
           "Gordo Construções e Tia Emília: fluxos de catálogo, leads, pagamento e automação com foco em operação real.",
         ],
@@ -546,7 +546,7 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
           slug: "otica-plus",
           title: "ÓticaPlus",
           description:
-            "SaaS multi-tenant com vitrine pública, propostas, pedidos/OS, financeiro, WhatsApp Agent e operação ponta a ponta.",
+            "Ficha digital da ótica sem papel: saldo único calculado no backend, carnê rastreável e entrega com valor em aberto sob confirmação explícita.",
         },
         {
           slug: "digital-net-telecom",
@@ -819,7 +819,7 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
         deliveredTitle: "What I have delivered",
         deliveredBullets: [
           "ONG Tudo por Amor: institutional website with headless CMS, technical SEO, and editorial autonomy for the team.",
-          "ÓticaPlus: multi-tenant SaaS for optical stores with shareable quotes, orders, finance, public storefronts, WhatsApp Agent, QR/OCR, and tenant governance.",
+          "ÓticaPlus: a digital record replacing the optical shop's paper card — purchase, production, delivery, installments, and warranty with one true balance on every screen. New version closed, not yet with real users.",
           "Provedor Connect and Digital.Net: ISP products with self-service, admin dashboards, APIs, and operational standardization.",
           "Gordo Construções and Tia Emília: catalog, lead, payment, and automation flows focused on real-world operations.",
         ],
@@ -908,7 +908,7 @@ export const profileContent: Record<Locale, LocalizedProfileContent> = {
           slug: "otica-plus",
           title: "ÓticaPlus",
           description:
-            "Multi-tenant SaaS with public storefronts, quotes, orders, finance, WhatsApp Agent, and end-to-end operations.",
+            "Paperless optical shop record: one backend-computed balance, traceable installments, and delivery with an open amount only under explicit confirmation.",
         },
         {
           slug: "digital-net-telecom",

@@ -13,7 +13,7 @@ export function getFeaturedProjects(limit = 3): Project[] {
   const featuredOrder = [
     "pitomba-bio",
     "mercantils",
-    "digital-net-telecom",
+    "otica-plus",
     "gordo-construcoes",
     "ong-tudo-por-amor",
   ];
