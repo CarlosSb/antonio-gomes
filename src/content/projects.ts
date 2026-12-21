@@ -894,6 +894,17 @@ Delivery with an open balance requires explicit confirmation showing the amount,
     },
     gallery: [
       {
+        src: "/cases/otica-plus/demo.gif",
+        alt: {
+          pt: "GIF demonstrativo do ÓticaPlus: Balcão, montagem da ficha, saldo e recebimento",
+          en: "ÓticaPlus demo GIF: counter, record building, balance, and payment",
+        },
+        caption: {
+          pt: "Demonstração em GIF (dados de teste): Balcão → montagem da ficha em três perguntas → ficha da cliente → saldo único → receber parcela.",
+          en: "GIF demo (test data): Counter → building the record in three questions → customer record → single balance → receiving an installment.",
+        },
+      },
+      {
         src: "/cases/otica-plus/balcao-desktop-v2.png",
         alt: {
           pt: "Balcão do ÓticaPlus com atendimentos em andamento ordenados por prioridade",
@@ -905,94 +916,6 @@ Delivery with an open balance requires explicit confirmation showing the amount,
         },
       },
       {
-        src: "/cases/otica-plus/painel-desktop-v2.png",
-        alt: {
-          pt: "Painel do ÓticaPlus com fichas esperando, valor a receber e fila inteligente",
-          en: "ÓticaPlus dashboard with waiting records, amount receivable, and smart queue",
-        },
-        caption: {
-          pt: "Painel do dono: fichas esperando, quanto tem a receber e a fila inteligente do que merece atenção hoje.",
-          en: "Owner dashboard: waiting records, how much is receivable, and the smart queue of what deserves attention today.",
-        },
-      },
-      {
-        src: "/cases/otica-plus/nova-ficha-busca-desktop-v2.png",
-        alt: {
-          pt: "Nova ficha começando pela busca do cliente por nome, CPF, telefone ou voz",
-          en: "New record starting with customer search by name, ID, phone, or voice",
-        },
-        caption: {
-          pt: "Nova ficha começa buscando o cliente — por nome, CPF, telefone ou falando o nome — ou atendendo um cliente novo em branco.",
-          en: "A new record starts by finding the customer — by name, ID, phone, or speaking the name — or serving a new customer from scratch.",
-        },
-      },
-      {
-        src: "/cases/otica-plus/nova-ficha-cliente-desktop-v2.png",
-        alt: {
-          pt: "Dados do cliente editados direto na ficha, sem cadastro separado",
-          en: "Customer details edited directly on the record, with no separate registration",
-        },
-        caption: {
-          pt: "Dados do cliente na própria ficha: nome e WhatsApp editados ali mesmo, sem tela de cadastro separada.",
-          en: "Customer details on the record itself: name and WhatsApp edited right there, with no separate registration screen.",
-        },
-      },
-      {
-        src: "/cases/otica-plus/nova-ficha-compra-desktop-v2.png",
-        alt: {
-          pt: "Etapa O que comprou da nova ficha, com armação e lentes",
-          en: "What they bought step of the new record, with frame and lenses",
-        },
-        caption: {
-          pt: "Montagem da ficha em três perguntas — a primeira: o que comprou? Armação, lentes e tipo de atendimento.",
-          en: "Building the record in three questions — the first: what did they buy? Frame, lenses, and service type.",
-        },
-      },
-      {
-        src: "/cases/otica-plus/nova-ficha-receita-desktop-v2.png",
-        alt: {
-          pt: "Receita óptica na ficha, com opção de fotografar pelo celular",
-          en: "Optical prescription on the record, with an option to photograph it by phone",
-        },
-        caption: {
-          pt: "Receita óptica dentro da ficha: OD/OE com esférico, cilíndrico, eixo e DNP — ou fotografar a receita pelo celular e preencher automático.",
-          en: "Optical prescription inside the record: OD/OS with sphere, cylinder, axis, and PD — or photograph the prescription by phone and fill it automatically.",
-        },
-      },
-      {
-        src: "/cases/otica-plus/nova-ficha-valor-desktop-v2.png",
-        alt: {
-          pt: "Etapa Quanto é da nova ficha, com total e valor já pago",
-          en: "How much step of the new record, with total and amount already paid",
-        },
-        caption: {
-          pt: "Segunda pergunta: quanto é? Total, entrada e saldo nascem dos itens da ficha, sem conta de cabeça.",
-          en: "Second question: how much? Total, down payment, and balance come from the record's items, with no mental math.",
-        },
-      },
-      {
-        src: "/cases/otica-plus/nova-ficha-pagamento-desktop-v2.png",
-        alt: {
-          pt: "Etapa Como paga da nova ficha, com status, origem das peças e carnê",
-          en: "How they pay step of the new record, with status, parts origin, and installment book",
-        },
-        caption: {
-          pt: "Terceira pergunta: como paga? Status da ficha, origem da armação e da lente, produção, prazo e carnê se precisar.",
-          en: "Third question: how do they pay? Record status, frame and lens origin, production, deadline, and installment book if needed.",
-        },
-      },
-      {
-        src: "/cases/otica-plus/ficha-cliente-desktop-v2.png",
-        alt: {
-          pt: "Ficha da cliente no ÓticaPlus com ficha ativa pronta para retirada",
-          en: "Customer record in ÓticaPlus with an active record ready for pickup",
-        },
-        caption: {
-          pt: "A ficha da cliente (dados de teste): ficha ativa, etapa de produção e status em uma tela só.",
-          en: "The customer record (test data): active record, production stage, and status on a single screen.",
-        },
-      },
-      {
         src: "/cases/otica-plus/saldo-carne-desktop-v2.png",
         alt: {
           pt: "Saldo devedor único da ficha e parcelas pendentes do carnê",
@@ -1001,17 +924,6 @@ Delivery with an open balance requires explicit confirmation showing the amount,
         caption: {
           pt: "Um único saldo verdadeiro: R$ 495,87 em 3 parcelas pendentes, calculado no backend e igual em qualquer tela.",
           en: "One true balance: R$ 495.87 across 3 pending installments, computed in the backend and identical on every screen.",
-        },
-      },
-      {
-        src: "/cases/otica-plus/receber-parcela-desktop-v2.png",
-        alt: {
-          pt: "Receber pagamento de parcela do carnê com valor parcial",
-          en: "Receiving an installment payment with a partial amount",
-        },
-        caption: {
-          pt: "Receber parcela em um fluxo só: parcela vencida, forma de pagamento e valor parcial, sem recalcular saldo na tela.",
-          en: "Receiving an installment in a single flow: overdue installment, payment method, and partial amount, with no balance recomputed on screen.",
         },
       },
     ],

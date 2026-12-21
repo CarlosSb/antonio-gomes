@@ -42,12 +42,12 @@ export default function ProjectGallery({ items }: ProjectGalleryProps) {
         {items.map((item) => (
           <figure
             key={`${item.src}-${item.alt}`}
-            className="overflow-hidden rounded-xl border border-slate-800 bg-slate-900/40"
+            className={`overflow-hidden rounded-xl border border-slate-800 bg-slate-900/40 ${item.src.endsWith(".gif") ? "sm:col-span-2" : ""}`}
           >
             <button
               type="button"
               onClick={() => setActiveItem(item)}
-              className="group relative block aspect-[16/9] w-full overflow-hidden text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500"
+              className={`group relative block w-full overflow-hidden text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500 ${item.src.endsWith(".gif") ? "aspect-[3/4] sm:aspect-[4/3]" : "aspect-[16/9]"}`}
               aria-label={item.caption ? `${item.alt}. ${item.caption}` : item.alt}
             >
               <Image
@@ -55,7 +55,8 @@ export default function ProjectGallery({ items }: ProjectGalleryProps) {
                 alt={item.alt}
                 fill
                 sizes="(max-width: 640px) 100vw, 50vw"
-                className="object-cover object-top transition duration-300 group-hover:scale-[1.02]"
+                unoptimized={item.src.endsWith(".gif")}
+                className={`${item.src.endsWith(".gif") ? "object-contain" : "object-cover object-top"} transition duration-300 group-hover:scale-[1.02]`}
               />
             </button>
             {item.caption ? (
