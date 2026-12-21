@@ -39,25 +39,41 @@ export default function ProjectGallery({ items }: ProjectGalleryProps) {
   return (
     <>
       <div className="grid gap-4 sm:grid-cols-2">
-        {items.map((item) => (
+        {items.map((item) => {
+          const isVideo = item.src.endsWith(".mp4");
+          const isWide = isVideo || item.src.endsWith(".gif");
+          return (
           <figure
             key={`${item.src}-${item.alt}`}
-            className={`overflow-hidden rounded-xl border border-slate-800 bg-slate-900/40 ${item.src.endsWith(".gif") ? "sm:col-span-2" : ""}`}
+            className={`overflow-hidden rounded-xl border border-slate-800 bg-slate-900/40 ${isWide ? "sm:col-span-2" : ""}`}
           >
             <button
               type="button"
               onClick={() => setActiveItem(item)}
-              className={`group relative block w-full overflow-hidden text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500 ${item.src.endsWith(".gif") ? "aspect-[3/4] sm:aspect-[4/3]" : "aspect-[16/9]"}`}
+              className={`group relative block w-full overflow-hidden text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500 ${isVideo ? "aspect-video" : item.src.endsWith(".gif") ? "aspect-[3/4] sm:aspect-[4/3]" : "aspect-[16/9]"}`}
               aria-label={item.caption ? `${item.alt}. ${item.caption}` : item.alt}
             >
-              <Image
-                src={item.src}
-                alt={item.alt}
-                fill
-                sizes="(max-width: 640px) 100vw, 50vw"
-                unoptimized={item.src.endsWith(".gif")}
-                className={`${item.src.endsWith(".gif") ? "object-contain" : "object-cover object-top"} transition duration-300 group-hover:scale-[1.02]`}
-              />
+              {isVideo ? (
+                <video
+                  src={item.src}
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  preload="metadata"
+                  aria-label={item.alt}
+                  className="absolute inset-0 h-full w-full object-cover"
+                />
+              ) : (
+                <Image
+                  src={item.src}
+                  alt={item.alt}
+                  fill
+                  sizes="(max-width: 640px) 100vw, 50vw"
+                  unoptimized={item.src.endsWith(".gif")}
+                  className={`${item.src.endsWith(".gif") ? "object-contain" : "object-cover object-top"} transition duration-300 group-hover:scale-[1.02]`}
+                />
+              )}
             </button>
             {item.caption ? (
               <figcaption className="border-t border-slate-800 px-3 py-2 text-xs text-slate-400">
@@ -65,7 +81,8 @@ export default function ProjectGallery({ items }: ProjectGalleryProps) {
               </figcaption>
             ) : null}
           </figure>
-        ))}
+          );
+        })}
       </div>
 
       {activeItem ? (
@@ -92,13 +109,25 @@ export default function ProjectGallery({ items }: ProjectGalleryProps) {
               </button>
             </div>
             <div className="relative min-h-0 flex-1 bg-slate-950">
-              <Image
-                src={activeItem.src}
-                alt={activeItem.alt}
-                fill
-                sizes="100vw"
-                className="object-contain object-top"
-              />
+              {activeItem.src.endsWith(".mp4") ? (
+                <video
+                  src={activeItem.src}
+                  controls
+                  autoPlay
+                  loop
+                  playsInline
+                  aria-label={activeItem.alt}
+                  className="absolute inset-0 h-full w-full object-contain"
+                />
+              ) : (
+                <Image
+                  src={activeItem.src}
+                  alt={activeItem.alt}
+                  fill
+                  sizes="100vw"
+                  className="object-contain object-top"
+                />
+              )}
             </div>
             {activeItem.caption ? (
               <p className="border-t border-slate-800 px-3 py-2 text-xs text-slate-400">

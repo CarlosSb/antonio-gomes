@@ -1,6 +1,6 @@
 import { oticaPlusScreenshots } from "@/content/otica-plus-screenshots";
 
-// Serve as mídias do ÓticaPlus (GIF demo + PNGs) em /cases/otica-plus/*.
+// Serve as mídias do ÓticaPlus (vídeo demo MP4 + PNGs) em /cases/otica-plus/*.
 // Os PNGs vão embutidos em base64 porque o conector do GitHub grava
 // binários como texto (mesmo padrão da rota resume-pt.pdf).
 export const dynamic = "force-static";
@@ -20,7 +20,7 @@ export async function GET(
   }
   return new Response(Buffer.from(base64, "base64"), {
     headers: {
-      "Content-Type": file.endsWith(".gif") ? "image/gif" : "image/png",
+      "Content-Type": file.endsWith(".mp4") ? "video/mp4" : file.endsWith(".gif") ? "image/gif" : "image/png",
       "Cache-Control": "public, max-age=31536000, immutable",
     },
   });

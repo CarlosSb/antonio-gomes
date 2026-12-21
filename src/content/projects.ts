@@ -894,14 +894,14 @@ Delivery with an open balance requires explicit confirmation showing the amount,
     },
     gallery: [
       {
-        src: "/cases/otica-plus/demo.gif",
+        src: "/cases/otica-plus/demo.mp4",
         alt: {
-          pt: "GIF demonstrativo do ÓticaPlus: Balcão, montagem da ficha, saldo e recebimento",
-          en: "ÓticaPlus demo GIF: counter, record building, balance, and payment",
+          pt: "Vídeo demonstrativo do ÓticaPlus: Painel, Balcão, montagem da ficha, saldo e recebimento",
+          en: "ÓticaPlus demo video: dashboard, counter, record building, balance, and payment",
         },
         caption: {
-          pt: "Demonstração em GIF (dados de teste): Balcão → montagem da ficha em três perguntas → ficha da cliente → saldo único → receber parcela.",
-          en: "GIF demo (test data): Counter → building the record in three questions → customer record → single balance → receiving an installment.",
+          pt: "Demonstração em vídeo (dados de teste): Painel → Balcão → montagem da ficha em três perguntas → ficha da cliente → saldo único → receber parcela.",
+          en: "Video demo (test data): Dashboard → Counter → building the record in three questions → customer record → single balance → receiving an installment.",
         },
       },
       {
