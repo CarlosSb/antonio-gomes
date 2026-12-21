@@ -797,10 +797,10 @@ That allowed the product to support multiple SGP providers without rewriting the
       en: "ÓticaPlus – The optical shop record, without paper",
     },
     cardImage: {
-      src: "/cases/otica-plus/balcao-desktop-v2.png",
+      src: "/cases/otica-plus/painel-inicial.png",
       alt: {
-        pt: "Balcão do ÓticaPlus: fila de atendimentos com o próximo passo de cada ficha",
-        en: "ÓticaPlus counter: service queue with the next step of each record",
+        pt: "Painel inicial do ÓticaPlus: fila inteligente com o que merece atenção",
+        en: "ÓticaPlus home dashboard: smart queue with what needs attention",
       },
     },
     shortDescription: {
@@ -894,29 +894,29 @@ Delivery with an open balance requires explicit confirmation showing the amount,
     },
     gallery: [
       {
-        src: "/cases/otica-plus/demo.mp4",
+        src: "/cases/otica-plus/demo-real.mp4",
         alt: {
-          pt: "Vídeo demonstrativo do ÓticaPlus: Painel, Balcão, montagem da ficha, saldo e recebimento",
-          en: "ÓticaPlus demo video: dashboard, counter, record building, balance, and payment",
+          pt: "Gravação real do ÓticaPlus: Painel, Balcão, nova ficha, carnê, recebimento, estoque e relatórios",
+          en: "Real screen recording of ÓticaPlus: dashboard, counter, new record, installments, payment, stock, and reports",
         },
         caption: {
-          pt: "Demonstração em vídeo (dados de teste): Painel → Balcão → montagem da ficha em três perguntas → ficha da cliente → saldo único → receber parcela.",
-          en: "Video demo (test data): Dashboard → Counter → building the record in three questions → customer record → single balance → receiving an installment.",
+          pt: "Gravação real editada (dados de teste, 63s): Painel → Balcão → nova ficha em três perguntas → cliente e carnê → a receber → receber parcela → estoque, fornecedores e relatórios.",
+          en: "Edited real screen recording (test data, 63s): Dashboard → Counter → new record in three questions → customer and installments → receivables → receiving an installment → stock, suppliers, and reports.",
         },
       },
       {
-        src: "/cases/otica-plus/balcao-desktop-v2.png",
+        src: "/cases/otica-plus/painel-inicial.png",
         alt: {
-          pt: "Balcão do ÓticaPlus com atendimentos em andamento ordenados por prioridade",
-          en: "ÓticaPlus counter with ongoing services ordered by priority",
+          pt: "Painel inicial do ÓticaPlus com a fila inteligente do que merece atenção",
+          en: "ÓticaPlus home dashboard with the smart queue of what needs attention",
         },
         caption: {
-          pt: "O Balcão (dados de teste): fila de trabalho com o próximo passo de cada ficha primeiro — quem está pronto, quem deve, quem espera receita.",
-          en: "The Counter (test data): a work queue with each record's next step first — who is ready, who owes, who awaits a prescription.",
+          pt: "Tela inicial (dados de teste): o Painel mostra o que merece atenção primeiro — cobrança vencida, pronto para entrega, produção e rascunhos.",
+          en: "Home screen (test data): the dashboard shows what needs attention first — overdue charges, ready for delivery, production, and drafts.",
         },
       },
       {
-        src: "/cases/otica-plus/saldo-carne-desktop-v2.png",
+        src: "/cases/otica-plus/saldo-carne-real.png",
         alt: {
           pt: "Saldo devedor único da ficha e parcelas pendentes do carnê",
           en: "Single outstanding balance of the record and pending installments",
