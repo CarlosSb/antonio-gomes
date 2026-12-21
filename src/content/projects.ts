@@ -797,7 +797,7 @@ That allowed the product to support multiple SGP providers without rewriting the
       en: "ÓticaPlus – The optical shop record, without paper",
     },
     cardImage: {
-      src: "/cases/otica-plus/balcao.png",
+      src: "/cases/otica-plus/balcao-desktop.png",
       alt: {
         pt: "Balcão do ÓticaPlus: fila de atendimentos com o próximo passo de cada ficha",
         en: "ÓticaPlus counter: service queue with the next step of each record",
@@ -894,7 +894,7 @@ Delivery with an open balance requires explicit confirmation showing the amount,
     },
     gallery: [
       {
-        src: "/cases/otica-plus/balcao.png",
+        src: "/cases/otica-plus/balcao-desktop.png",
         alt: {
           pt: "Balcão do ÓticaPlus com atendimentos em andamento ordenados por prioridade",
           en: "ÓticaPlus counter with ongoing services ordered by priority",
@@ -905,7 +905,7 @@ Delivery with an open balance requires explicit confirmation showing the amount,
         },
       },
       {
-        src: "/cases/otica-plus/painel.png",
+        src: "/cases/otica-plus/painel-desktop.png",
         alt: {
           pt: "Painel do ÓticaPlus com fichas esperando, valor a receber e fila inteligente",
           en: "ÓticaPlus dashboard with waiting records, amount receivable, and smart queue",
@@ -916,7 +916,7 @@ Delivery with an open balance requires explicit confirmation showing the amount,
         },
       },
       {
-        src: "/cases/otica-plus/nova-ficha-busca.png",
+        src: "/cases/otica-plus/nova-ficha-busca-desktop.png",
         alt: {
           pt: "Nova ficha começando pela busca do cliente por nome, CPF, telefone ou voz",
           en: "New record starting with customer search by name, ID, phone, or voice",
@@ -927,7 +927,7 @@ Delivery with an open balance requires explicit confirmation showing the amount,
         },
       },
       {
-        src: "/cases/otica-plus/nova-ficha-cliente.png",
+        src: "/cases/otica-plus/nova-ficha-cliente-desktop.png",
         alt: {
           pt: "Dados do cliente editados direto na ficha, sem cadastro separado",
           en: "Customer details edited directly on the record, with no separate registration",
@@ -938,7 +938,7 @@ Delivery with an open balance requires explicit confirmation showing the amount,
         },
       },
       {
-        src: "/cases/otica-plus/nova-ficha-compra.png",
+        src: "/cases/otica-plus/nova-ficha-compra-desktop.png",
         alt: {
           pt: "Etapa O que comprou da nova ficha, com armação e lentes",
           en: "What they bought step of the new record, with frame and lenses",
@@ -949,7 +949,7 @@ Delivery with an open balance requires explicit confirmation showing the amount,
         },
       },
       {
-        src: "/cases/otica-plus/nova-ficha-receita.png",
+        src: "/cases/otica-plus/nova-ficha-receita-desktop.png",
         alt: {
           pt: "Receita óptica na ficha, com opção de fotografar pelo celular",
           en: "Optical prescription on the record, with an option to photograph it by phone",
@@ -960,7 +960,7 @@ Delivery with an open balance requires explicit confirmation showing the amount,
         },
       },
       {
-        src: "/cases/otica-plus/nova-ficha-valor.png",
+        src: "/cases/otica-plus/nova-ficha-valor-desktop.png",
         alt: {
           pt: "Etapa Quanto é da nova ficha, com total e valor já pago",
           en: "How much step of the new record, with total and amount already paid",
@@ -971,7 +971,7 @@ Delivery with an open balance requires explicit confirmation showing the amount,
         },
       },
       {
-        src: "/cases/otica-plus/nova-ficha-pagamento.png",
+        src: "/cases/otica-plus/nova-ficha-pagamento-desktop.png",
         alt: {
           pt: "Etapa Como paga da nova ficha, com status, origem das peças e carnê",
           en: "How they pay step of the new record, with status, parts origin, and installment book",
@@ -982,7 +982,7 @@ Delivery with an open balance requires explicit confirmation showing the amount,
         },
       },
       {
-        src: "/cases/otica-plus/ficha-cliente.png",
+        src: "/cases/otica-plus/ficha-cliente-desktop.png",
         alt: {
           pt: "Ficha da cliente no ÓticaPlus com ficha ativa pronta para retirada",
           en: "Customer record in ÓticaPlus with an active record ready for pickup",
@@ -993,7 +993,7 @@ Delivery with an open balance requires explicit confirmation showing the amount,
         },
       },
       {
-        src: "/cases/otica-plus/saldo-carne.png",
+        src: "/cases/otica-plus/saldo-carne-desktop.png",
         alt: {
           pt: "Saldo devedor único da ficha e parcelas pendentes do carnê",
           en: "Single outstanding balance of the record and pending installments",
@@ -1004,7 +1004,7 @@ Delivery with an open balance requires explicit confirmation showing the amount,
         },
       },
       {
-        src: "/cases/otica-plus/receber-parcela.png",
+        src: "/cases/otica-plus/receber-parcela-desktop.png",
         alt: {
           pt: "Receber pagamento de parcela do carnê com valor parcial",
           en: "Receiving an installment payment with a partial amount",

@@ -3,7 +3,7 @@
 // PNG em public/ nao decodifica. Servidas pela rota
 // src/app/cases/otica-plus/[file]/route.ts nos caminhos /cases/otica-plus/*.png.
 export const oticaPlusScreenshots: Record<string, string> = {
-  "balcao.png":
+  "balcao-desktop.png":
     "iVBORw0KGgoAAAANSUhEUgAABQAAAAJ/CAMAAAAQ6Y5fAAADAFBMVEX///////7//v///v3//f7+///+/v/+/v7+//3+/f/9/v39/f/9/f79/f38/f37/fn9" +
     "/P/9/P78/P38/Pz7/Pz9+//8+//8+/78+/z7+/z9+vz7+v77+v36+vz6+f/6+f76+f36+fv7+Pv3/P34+fr5+P75+P35+Pz5+Pn4+Pv69/r49/349/z49/r3" +
     "9/r59v349v349vz49vv49f339vz39vv39fz49vj29vv29fz29fv29fr19fr19vj29fj19fn19ff19fb29Pv19Pv19Pr19Pn18/r28/X28vv28vP18vPz9Pj0" +
@@ -542,7 +542,7 @@ export const oticaPlusScreenshots: Record<string, string> = {
     "eZXCSF/OiNA/moCox3YFNlTD6LDo3wU5F0teGwBV6dVCGJB4Sdakx5fsCyT+N0F8AF5BAGbicQAisR8h/14XABcXKeqVYVIuJfFFH4A+AH0Avm0AEsTb+ijR" +
     "lQHgOQTDyEUfgD4AfQC+dQD+eOVtAvASig9AH4A+AH0A+gD0AegD0AegD0AfgD4AfQD6APQB6APQFx+APgB9APoA9OUcAPx/4ERpfRyHYxMAAAAASUVORK5C" +
     "YII=",
-  "painel.png":
+  "painel-desktop.png":
     "iVBORw0KGgoAAAANSUhEUgAABQAAAAJ/CAMAAAAQ6Y5fAAADAFBMVEX///////z//Pr+///+/v/+/v7+//v+/f77/v79/f79/f38/f37/fr9/P78+/78/Pz7" +
     "+/z8+fr6+P34/P33+fv5+P75+P35+Pr2+Pz69/r49/349/z49/r19/r79vX49vz49vv49f339vz39vv39fv39vr29vv29fv29fr29vj29fn29fj29ff09fv0" +
     "9ffy9fj49Pb38vP19Pr19Pn19Pj18fP18Pn28PD18PD18O/09Pn08/n08/jz8/j08/bz8vj08vfz8vfz8vXx9Pfw8vXv8vbz8fny8fjy8ffy8Pfz8fby8fby" +
@@ -1168,7 +1168,7 @@ export const oticaPlusScreenshots: Record<string, string> = {
     "DqV+dAlaoJpPnfgquTDgFVvQasO/dKiRKvGZxX9+uSH1PUsU1324IrZLqTVTOeB9AHBto44A3rohcECpmcqm4NtNzxY34FvJKD4Dy6iRyqSeezDofZYywcH/" +
     "lEnblE4BqFP/2fITl9mL/yWlhayTyTrMLWYyGYd5iyspgwUanAGANDIqAvjR/uUUgI3AKNiDLxxAAI0k9ZDye4Euc2GATCzmVyrEo4FTlfPEgyGwWCE282D8" +
     "m4Drqc2SgPcAwJIXzsheb18KwH8DLqKy1tIEMMwAAAAASUVORK5CYII=",
-  "nova-ficha-busca.png":
+  "nova-ficha-busca-desktop.png":
     "iVBORw0KGgoAAAANSUhEUgAABQAAAAJ/CAMAAAAQ6Y5fAAADAFBMVEX///////7//v/+///+//7+/v/+/v7+/v39/v7+/f/9/f79/f39/fz8/f3+/P/8/P38" +
     "/Pz9+//7/P37+/77+/z7+/v5+/z7+v77+v37+vz5+vz8+f/6+f76+f36+fz5+fv7+P75+Pz5+Pr4+Pv69//59/749/349/z49/v3+fv2+Pr1+Pr1+Pn0+Pn3" +
     "9/j09/r09/n09/jz9/n69v/59v/59v359vz59f749v349vz49f339vz39vv39fz39vn49P339P739P339Pv29vr29fv29fr29fn29Pvz9vn19Pr19Pn09Pn1" +
@@ -1674,7 +1674,7 @@ export const oticaPlusScreenshots: Record<string, string> = {
     "nIwshybD/XR6OA5TLZc9QdvFgZa4SifTQ3DJoRVinAeIICjAKZbD4jgGbXn3N2XE2QcXNm46R9brWc65Sh9v9mao+Do0giAowMnCIAOoTlmERjjhOu+7PMJz" +
     "3ORFkAVfyB1OhGuUgUNq4Y0vfBDKc6/W1+G4rsM57nE9t0Zw3A4cGjF+OG4Ej5lUh/NReugw/DgiCAoQL4uJIAgKEEEQBAWIIAiCAkQQBEEBIgiCzFUB/v8B" +
     "RZK2c1RWhlsAAAAASUVORK5CYII=",
-  "nova-ficha-cliente.png":
+  "nova-ficha-cliente-desktop.png":
     "iVBORw0KGgoAAAANSUhEUgAABQAAAAJ/CAMAAAAQ6Y5fAAADAFBMVEX///////7//v/+///+//79//7+/v/+/v79/v/9/v7+/v38/v7+/f79/f/9/f79/f3+" +
     "/fz8/f/8/f78/f38/fz7/f38/P38/Pz7/P77/P37/Pz6/P38+//8+/77+/77+/z7+v76+/36+/z5+/z5+vz7+vr5+vv4+/34+v34+vz4+vv6+f35+P34+Pz8" +
     "+fT7+PP4+fr59/349/349/z69/L3+fr39/339/r39/n39/j2+Pn49v349vz49vv39vz39vv39fz29fz39vr29vr29fr69vD29vj29fj49PD58un48uf58ef4" +
@@ -2130,7 +2130,7 @@ export const oticaPlusScreenshots: Record<string, string> = {
     "igDFtE+UeR/Efi12u7mF1Zvt9hY8A1CAi1mAcH5v0FvoLQBtGpIJOY+jlkRuiBebO7H2L1UEaOo0EpGQVFgdxmxGSFjuLiBrm/ZbeAKgABe1ACnlGq32vJJW" +
     "f+9Vq9dHu74yteoKPCtShHPqKu64n1Ors+n7ErVWq6nC/YICXPwCZCKNHNjWgUTjPdGYvwgKcBFHgIwI4OI+RiwemSwSY/6TKggjx1ooFo2cEviTiAJMCQEi" +
     "CIICRAEiCIICRAEiCIICRAEiCIICRAEiCIICnEMB/v9fFEckOxLKWQAAAABJRU5ErkJggg==",
-  "nova-ficha-compra.png":
+  "nova-ficha-compra-desktop.png":
     "iVBORw0KGgoAAAANSUhEUgAABQAAAAJ/CAMAAAAQ6Y5fAAADAFBMVEX///////7//v///v7//vz+///+//79///9//7+/v/+/v79/v/9/v78/v7+/vv+/f79" +
     "/f/9/f79/f39/fz8/f/8/f78/f37/f79/P78/P38/Pz8/Pv7/P77/P37/Pz6/P39+/78+/78+/z7+/37+/r6+/36+/z6+/v5+/z6+vz5+vz5+vv5+vr6+fz4" +
     "+vv4+fz4+fv4+fr4+Pn59/349/349/z49/n3+Pr29/n59v349v349vz39v339vv39vn39vj39vf29vj49f329fz29fr39ff29fj29ff39P319fj19Pz19Pn1" +
@@ -2743,7 +2743,7 @@ export const oticaPlusScreenshots: Record<string, string> = {
     "7yetOQ+YYOZHKCDqXu21srNTsClgdtOcW9G3dxLeWB+EVsysLrbgqGvr1G800w0BkNSmANzOYWE/eU6x1ZfbjlDnh0jTColgh8nnWg+mvcU/xE1p56RIO7Iz" +
     "1/ikrlbuj65W/hXJ77fum9TVyruyO9uK0MU2fBQQlUQA/AaED+NWTqwuybedpQefW3tD4PuURshakra9j996en2UFGl/iABIalMAfi4gIaKn3NbrIF9ABEAC" +
     "IIm0DwDI80MjfV84Mh0BkABIIu0LAG6lsicAEgBJpLYD4JdJvkwAJACSSPsCgF9G3zwA/z+4sDU5dwDKWQAAAABJRU5ErkJggg==",
-  "nova-ficha-receita.png":
+  "nova-ficha-receita-desktop.png":
     "iVBORw0KGgoAAAANSUhEUgAABQAAAAJ/CAMAAAAQ6Y5fAAADAFBMVEX///////7//v/+///9///+//7+/v/+/v79/v/9/v79/v38/v7+/f79/f/9/f79/f38" +
     "/f/8/f78/f36/fv9/P78/P78/P38/Pz9+/78+/78+/z7/P/7/P77/P37/Pz7+/36/P36+/76+/36+/z6+/v6+vz5/P35+/75+/34+/35+/z5+v35+vz4+v34" +
     "+vz3+vz5+vv5+vr4+vv6+f35+fv5+fr5+fn5+P34+fv4+Pr59/349/349/z49/n59v349v349vz3+fv3+Pv2+Pv1+Pv3+fr3+Pr3+Pn2+Pr39/339/r29/r3" +
@@ -3366,7 +3366,7 @@ export const oticaPlusScreenshots: Record<string, string> = {
     "FR4yWHzs0ZOveSj/Gc0ShMe0TQLgKQHg1/94kgEYulHR9dKjv0IOl/WqGjwF4YUcVKt6ORxLaXo1H557u6prqcOqTSrruhqW9z9aquqV0wsQeS6n63rmTBJQ" +
     "2n3AVQTA0wjAr//lTy6cm1QAyqJqOU7DCD36XcFsNGrsFAAwyWqNhsliVy2nURZYueFYVw8F4INGJZneaNTDpxeArNRwnM3QWQRgyGg0DIEA+O//P+oi07kT" +
     "uJJQAAAAAElFTkSuQmCC",
-  "nova-ficha-valor.png":
+  "nova-ficha-valor-desktop.png":
     "iVBORw0KGgoAAAANSUhEUgAABQAAAAJ/CAMAAAAQ6Y5fAAADAFBMVEX///////7+///+//7//v/+/v/+/v7+/v39///9/v/9/v79/v38/v7+/f/9/f79/f39" +
     "/fz9/P78/f78/f38/P78/P38/Pv9+//8+//8+/78+/r7/f37/P37/Pz7/Pv6/Pz7+/76+/z6+/v5+/z7+v76+v76+f76+f35+v35+f75+f37+vz6+vz6+vv6" +
     "+fz7+vf5+vv4+v34+vz4+vr4+fr6+Pz5+P35+Pz4+P34+Pz5+Pr59/z49/349/z59/v49/v49/r59/f2+fr29/r59vr49vz49vv49f339v339vv39vr39fv2" +
@@ -3870,7 +3870,7 @@ export const oticaPlusScreenshots: Record<string, string> = {
     "cARIVv/16MtRaEAEQSSi1HePvpVKFpIAyaqXj76bLkEFIshC15/s+Y+O/klKFpYACdl16NDLK/GmgwiyoPUnyXr3yEfPh5AFJ0Cy6sOjh3al4I1XEWRhcp9I" +
     "JFv/1iHIBW9KIHNdgCTi9x+ePPRWXrxMhCDIQkMSlbrr3c+O/nUmEyDMKwESInv+3UNHP3r35cLN6asQBFkopKRv3rXvw0NHDv0pPe5m7TEPBEh7xOR99JdD" +
     "wEcIgiwY+Gu+cN0tqGM2BPj/B9oD4TamSym7AAAAAElFTkSuQmCC",
-  "nova-ficha-pagamento.png":
+  "nova-ficha-pagamento-desktop.png":
     "iVBORw0KGgoAAAANSUhEUgAABQAAAAJ/CAMAAAAQ6Y5fAAADAFBMVEX///////7//v/+///+//79///+/v/+/v7+/v39/v/9/v79/v3+/f79/f/9/f79/f39" +
     "/fz8/v78/f/8/f78/f38/fz7/f3+/P/9/P/9/P79/P38/P38/Pz7/P37/Pz7/Pv9+//8+//8+/77+/78+/37+/37+/z7+/v7+v76+/z6+/v6+v36+vv5+vr4" +
     "+v34+vz4+vv6+f76+f35+f34+f35+fv6+Pz5+P35+Pz4+P34+Pz4+Pr59/z49/349/z59/r49/v49/r59/j3+Pr39/r49v349vz49vv39vz39vv39fz59vj4" +
@@ -4407,7 +4407,7 @@ export const oticaPlusScreenshots: Record<string, string> = {
     "AKIwU5XKfC3TBG9UK8f/tQBKLcUTHVLJq+Mv4g1GXkMLmzbwp1zBTq3ptwB8qVvhPnn27bED+F+lOHMWAOGuzCD7/G2fsZQ0dygbWuCEMeex3MxhujROGOmI" +
     "moJ9SqNw0xXT7OcDEFY9GqfsBu0EGfnSl3+mqwGg/uYCvPrVXmat+3v/AFh48/vFPsbpQ/NGNfcAT4VJ5wRNY4eNE03O61f8uqqS+AtzcO9fTw8313wAP6/M" +
     "XajpkQjG/GlZDEPmATaEl/2DNZ03vkfU+v8IwP8BdxuexHY3vlMAAAAASUVORK5CYII=",
-  "ficha-cliente.png":
+  "ficha-cliente-desktop.png":
     "iVBORw0KGgoAAAANSUhEUgAABQAAAAJ/CAMAAAAQ6Y5fAAADAFBMVEX///////7+///+//79//7//v/+/v/+/v7+/v3+/f79/v79/v39/f/9/f79/f39/fz8" +
     "/v38/f78/f38/fz9/P38/P78/P38/Pz7/fz7/P77/P37/Pz6/Pz9+//8+//8+/78+/z7+/37+/z7+/v6+/36+/z6+/v5+/v7+vz6+vv5+vz5+vv5+vr6+fz5" +
     "+fv4+fr59/349/349/z49/n3+Pn19/f59v349v349vz39vz39vv39vj29vn49f329fv29fr29ff38/z19ff19Pr19Pn19Pfz9Pb18/v08/jz8/n08/X08vrz" +
@@ -4899,7 +4899,7 @@ export const oticaPlusScreenshots: Record<string, string> = {
     "cR/Zdof2uzMBkgUJgngA7HcXAowwIEmQIIj7LL8789+dC3CKBAmCIO4Pd+ywuxIgKZAgiKWrv7sWIJmQIIgl5717LkCCIIglBwmQIAgSIEEQBAmQIAiCBEgQ" +
     "BEECJIj/fzt1TAMAAAAgqH9rc7hBBA/BAAEMEMAAAQwQwAABDBDAAAEMEMAAAQwQwAABDBDAAAEMEMAAAQwQwAABDBDAAAEMEMAAAQwQwAABDBAwQBEAAwQw" +
     "QAADBDBAAAMEMEAAAwSYCvmiCKYsa4/NAAAAAElFTkSuQmCC",
-  "saldo-carne.png":
+  "saldo-carne-desktop.png":
     "iVBORw0KGgoAAAANSUhEUgAABQAAAAJ/CAMAAAAQ6Y5fAAADAFBMVEX///////7+///+//79//7//v///v7+/v/+/v7+/v3//f///f7//f3+/f79/v/9/v79" +
     "/v39/f/9/f79/f39/fz8/v38/f78/f38/fz//Pz+/P38/P38/Pz8/Pv7/fz7/P77/P37/Pz++/v8+/78+/z7+/77+/37+/z7+/v9+fr6/Pz6+/36+/z6+/v5" +
     "+/v6+vz5+vz5+vv5+vr4+vr5+fv5+P34+fr4+fj4+Pr3+Pn99/j49/349/z49/r29/j99vb49vz49f339vz39vv39vn39fz29vz29fz29fr19vf89PX19Pv1" +
@@ -5239,7 +5239,7 @@ export const oticaPlusScreenshots: Record<string, string> = {
     "dplcYGBa2KfdznxRDZ5C3B9QB9OEIA9a95PpEOAyOSp/+tijgQA9iD9AgNPpQFXQlAtwGT59ECCAAD0EedCUCjAI0R8ECCBAD0K1buoEqEJ1Q4AAAvQoXgia" +
     "GgG+sQ49HxAggAA9jh9NiQDX4XMHAQII0AORT4EA16GaIUAAAXokc5+1AH+yFp86CBBAgJ4aA/7kGUeAaP+DAAEE6LEsfOOZChDDXyBAAAF6MMueoQDfWIb6" +
     "hQABBOjJrH12AkQHCAQIIEDPRv7sBIgEGAIEEOAsSoL/f+WICX0D4DCWAAAAAElFTkSuQmCC",
-  "receber-parcela.png":
+  "receber-parcela-desktop.png":
     "iVBORw0KGgoAAAANSUhEUgAABQAAAAJ/CAMAAAAQ6Y5fAAADAFBMVEX////+//////3+/v79/f39/P38/P38/Pz//Pf7/P38+/v7+vv6+vv5+/z5+vz4+v34" +
     "+vz5+vr4+vv3+vz7+fr6+f36+fr6+fn5+fv4+fz4+fv5+fr5+fn4+fr3+fv7+Pn5+Pv5+Pn5+Pj59/n4+Pr49/n49vj3+Pn39vz39vv39vj49PX2+Pn29/n2" +
     "9/j19/j29vj09vf29fr29ff19ff19fb09ff19Pj09Pb09PXz9Pbz8/bz8/Xz8/Py8/Xz8vTx8fT/7Orx8PP+6Of95uX45ub25ebv7vLt7fDt7e/s7fHt7PDs" +
