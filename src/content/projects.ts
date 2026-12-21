@@ -797,10 +797,10 @@ That allowed the product to support multiple SGP providers without rewriting the
       en: "ÓticaPlus – The optical shop record, without paper",
     },
     cardImage: {
-      src: "/cases/otica-plus/dashboard.png",
+      src: "/cases/otica-plus/saldo-carne.png",
       alt: {
-        pt: "Tela inicial do projeto ÓticaPlus",
-        en: "ÓticaPlus home screen",
+        pt: "Financeiro da ficha no ÓticaPlus: saldo devedor único e parcelas do carnê",
+        en: "ÓticaPlus record finances: single outstanding balance and installment book",
       },
     },
     shortDescription: {
@@ -894,14 +894,36 @@ Delivery with an open balance requires explicit confirmation showing the amount,
     },
     gallery: [
       {
-        src: "/cases/otica-plus/dashboard.png",
+        src: "/cases/otica-plus/ficha-cliente.png",
         alt: {
-          pt: "Dashboard do SaaS ÓticaPlus",
-          en: "ÓticaPlus SaaS dashboard",
+          pt: "Ficha da cliente no ÓticaPlus com ficha ativa pronta para retirada",
+          en: "Customer record in ÓticaPlus with an active record ready for pickup",
         },
         caption: {
-          pt: "Dashboard principal com visão operacional do SaaS para óticas.",
-          en: "Main dashboard with the operational SaaS overview for optical stores.",
+          pt: "A ficha da cliente (dados de teste): ficha ativa, etapa de produção e status em uma tela só.",
+          en: "The customer record (test data): active record, production stage, and status on a single screen.",
+        },
+      },
+      {
+        src: "/cases/otica-plus/saldo-carne.png",
+        alt: {
+          pt: "Saldo devedor único da ficha e parcelas pendentes do carnê",
+          en: "Single outstanding balance of the record and pending installments",
+        },
+        caption: {
+          pt: "Um único saldo verdadeiro: R$ 495,87 em 3 parcelas pendentes, calculado no backend e igual em qualquer tela.",
+          en: "One true balance: R$ 495.87 across 3 pending installments, computed in the backend and identical on every screen.",
+        },
+      },
+      {
+        src: "/cases/otica-plus/receber-parcela.png",
+        alt: {
+          pt: "Receber pagamento de parcela do carnê com valor parcial",
+          en: "Receiving an installment payment with a partial amount",
+        },
+        caption: {
+          pt: "Receber parcela em um fluxo só: parcela vencida, forma de pagamento e valor parcial, sem recalcular saldo na tela.",
+          en: "Receiving an installment in a single flow: overdue installment, payment method, and partial amount, with no balance recomputed on screen.",
         },
       },
     ],
