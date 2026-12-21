@@ -54,10 +54,10 @@ export const projects: Project[] = [
     },
     mainCase: true,
     cardImage: {
-      src: "/cases/pitomba-bio/home.png",
+      src: "/cases/pitomba-bio/inicio.png",
       alt: {
-        pt: "Landing page do Pitomba Bio com preview de uma bio publicada",
-        en: "Pitomba Bio landing page with a published bio preview",
+        pt: "Tela inicial do Pitomba Bio: a página que vende, agenda e lota eventos",
+        en: "Pitomba Bio home screen: the page that sells, books, and fills events",
       },
     },
     shortDescription: {
@@ -78,8 +78,8 @@ export const projects: Project[] = [
     },
     stack: ["Next.js 16", "React 19", "TypeScript", "MongoDB", "Vercel Blob", "Framer Motion", "Tailwind CSS"],
     highlights: {
-      pt: ["Editor visual contextual com blocos modulares", "Rascunho local e publicação integrada ao cadastro", "Temas cadastráveis sem nova alteração de schema", "Persistência otimista com controle de concorrência", "Onboarding guiado e analytics anônimo"],
-      en: ["Contextual visual editor with modular blocks", "Local drafts and publishing integrated with signup", "Database-driven themes without schema changes", "Optimistic persistence with concurrency control", "Guided onboarding and anonymous analytics"],
+      pt: ["Editor visual contextual com blocos modulares", "Rascunho local e publicação integrada ao cadastro", "Temas cadastráveis sem nova alteração de schema", "Persistência otimista com controle de concorrência", "Onboarding guiado e analytics anônimo", "WhatsApp, Pix, agenda e vitrine na mesma página, sem comissão"],
+      en: ["Contextual visual editor with modular blocks", "Local drafts and publishing integrated with signup", "Database-driven themes without schema changes", "Optimistic persistence with concurrency control", "Guided onboarding and anonymous analytics", "WhatsApp, Pix, booking, and storefront on one page, commission-free"],
     },
     architecture: {
       pt: ["Next.js App Router com rotas públicas e editor autenticado", "MongoDB para páginas, temas e contas", "Vercel Blob para imagens e mídia", "Persistência local para rascunhos sem cadastro"],
@@ -95,14 +95,25 @@ export const projects: Project[] = [
     },
     gallery: [
       {
-        src: "/cases/pitomba-bio/home.png",
+        src: "/cases/pitomba-bio/demo.mp4",
         alt: {
-          pt: "Landing page do Pitomba Bio com preview interativo da bio",
-          en: "Pitomba Bio landing page with an interactive bio preview",
+          pt: "Vídeo passo a passo do Pitomba Bio: criar, editar, publicar e compartilhar a página",
+          en: "Step-by-step Pitomba Bio video: create, edit, publish, and share the page",
         },
         caption: {
-          pt: "A página apresenta a criação de uma presença digital simples, personalizável e publicável.",
-          en: "The page presents a simple, customizable, and publishable digital presence experience.",
+          pt: "Passo a passo (19s, dados de teste): escolher o nome → editar na própria página → perfil e primeiro link → WhatsApp → publicar → blocos e vitrine → página pública → compartilhar.",
+          en: "Step by step (19s, test data): pick the name → edit on the page itself → profile and first link → WhatsApp → publish → blocks and storefront → public page → share.",
+        },
+      },
+      {
+        src: "/cases/pitomba-bio/inicio.png",
+        alt: {
+          pt: "Tela inicial do Pitomba Bio com o campo pitomba.bio/seu-negocio",
+          en: "Pitomba Bio home screen with the pitomba.bio/your-business field",
+        },
+        caption: {
+          pt: "Começa pelo nome do negócio: WhatsApp, Pix, agenda, vitrine e ingressos em um só lugar, sem comissão sobre as vendas.",
+          en: "It starts with the business name: WhatsApp, Pix, booking, storefront, and tickets in one place, with no commission on sales.",
         },
       },
     ],
