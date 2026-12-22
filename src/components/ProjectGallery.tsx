@@ -7,6 +7,7 @@ type ProjectGalleryItem = {
   src: string;
   alt: string;
   caption?: string;
+  portrait?: boolean;
 };
 
 type ProjectGalleryProps = {
@@ -50,7 +51,7 @@ export default function ProjectGallery({ items }: ProjectGalleryProps) {
             <button
               type="button"
               onClick={() => setActiveItem(item)}
-              className={`group relative block w-full overflow-hidden text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500 ${isVideo ? "aspect-video" : item.src.endsWith(".gif") ? "aspect-[3/4] sm:aspect-[4/3]" : "aspect-[16/9]"}`}
+              className={`group relative block w-full overflow-hidden text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500 ${isVideo ? "aspect-video" : item.src.endsWith(".gif") ? "aspect-[3/4] sm:aspect-[4/3]" : item.portrait ? "aspect-[4/5]" : "aspect-[16/9]"}`}
               aria-label={item.caption ? `${item.alt}. ${item.caption}` : item.alt}
             >
               {isVideo ? (
