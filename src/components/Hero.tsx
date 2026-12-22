@@ -97,7 +97,7 @@ export default function Hero({ content, locale, projects }: HeroProps) {
                       alt={media ? localizeText(media.alt, locale) : getProjectTitle(project, locale)}
                       fill
                       sizes="(max-width: 640px) 80vw, 440px"
-                      className="object-cover transition duration-500 hover:scale-105"
+                      className={`transition duration-500 hover:scale-105 ${media?.portrait ? "bg-white object-contain" : "object-cover"}`}
                     />
                   ) : null}
                 </div>
