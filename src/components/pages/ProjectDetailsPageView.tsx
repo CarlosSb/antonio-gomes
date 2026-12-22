@@ -39,7 +39,7 @@ export default function ProjectDetailsPageView({
   const results = localizeList(project.results, locale);
   const gallery = project.gallery ?? [];
   const localizedGallery = gallery.map((item) => ({
-    src: item.src,
+    src: item.src, portrait: item.portrait,
     alt: localizeText(item.alt, locale),
     caption: localizeText(item.caption, locale),
   }));
