@@ -56,6 +56,7 @@ export const projects: Project[] = [
     mainCase: true,
     cardImage: {
       src: "/cases/pitomba-bio/inicio.png",
+      portrait: true,
       alt: {
         pt: "Tela inicial do Pitomba Bio: a página que vende, agenda e lota eventos",
         en: "Pitomba Bio home screen: the page that sells, books, and fills events",
