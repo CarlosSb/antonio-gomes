@@ -55,11 +55,10 @@ export const projects: Project[] = [
     },
     mainCase: true,
     cardImage: {
-      src: "/cases/pitomba-bio/inicio.png",
-      portrait: true,
+      src: "/cases/pitomba-bio/media-generation-capa-apresenta-o-16-9-usando-s-0-9afd7e5e-580e-4b2c-b609-f10356795486.webp",
       alt: {
-        pt: "Tela inicial do Pitomba Bio: a página que vende, agenda e lota eventos",
-        en: "Pitomba Bio home screen: the page that sells, books, and fills events",
+        pt: "Capa de apresentação do Pitomba Bio",
+        en: "Pitomba Bio presentation cover",
       },
     },
     shortDescription: {
@@ -811,10 +810,9 @@ That allowed the product to support multiple SGP providers without rewriting the
       en: "ÓticaPlus – The optical shop record, without paper",
     },
     cardImage: {
-      src: "/cases/otica-plus/painel-inicial.png",
+      src: "/cases/oticaplus/media-generation-capa-apresenta-o-16-9-ticaplus-0-53e0b4f2-6c91-49ba-b66a-7fa6fe809ec6.webp",
       alt: {
-        pt: "Painel inicial do ÓticaPlus: fila inteligente com o que merece atenção",
-        en: "ÓticaPlus home dashboard: smart queue with what needs attention",
+        pt: "Capa de apresentação da ÓticaPlus", en: "ÓticaPlus presentation cover",
       },
     },
     shortDescription: {
