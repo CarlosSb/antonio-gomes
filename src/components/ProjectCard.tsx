@@ -43,10 +43,10 @@ export default function ProjectCard({ project, content, locale, showDetails = tr
                   alt={localizeText(projectHeroMedia.alt, locale)}
                   fill
                   sizes="(max-width: 768px) 100vw, 33vw"
-                  className="object-cover"
+                  className={featured && projectHeroMedia.portrait ? "bg-white object-contain" : "object-cover"}
                 />
               )}
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-900/40 to-slate-950/10" />
+              <div className={featured && projectHeroMedia.portrait ? "hidden" : "absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-900/40 to-slate-950/10"} />
             </>
           ) : (
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_15%,rgba(56,189,248,0.28),transparent_55%),linear-gradient(140deg,rgba(15,23,42,0.95),rgba(2,6,23,1))]" />
