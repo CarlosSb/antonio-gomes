@@ -14,6 +14,7 @@ export type ProjectScreenshot = {
   type?: "image" | "video";
   poster?: string;
   caption?: LocalizedText;
+  portrait?: boolean;
 };
 
 export type ProjectMetric = {
@@ -107,6 +108,7 @@ export const projects: Project[] = [
       },
       {
         src: "/cases/pitomba-bio/inicio.png",
+        portrait: true,
         alt: {
           pt: "Tela inicial do Pitomba Bio com o campo pitomba.bio/seu-negocio",
           en: "Pitomba Bio home screen with the pitomba.bio/your-business field",
